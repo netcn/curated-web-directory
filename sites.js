@@ -599,7 +599,7 @@ window.sitesData = {
     ]
   },
   en: {
-    "热门": [
+    "Hot": [
       {name:"Google",url:"https://www.google.com/"},
       {name:"YouTube",url:"https://www.youtube.com/"},
       {name:"Facebook",url:"https://www.facebook.com/"},

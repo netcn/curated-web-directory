@@ -253,7 +253,7 @@ function doSearch(){
   if(!q){G.querySelectorAll('.category-section').forEach(function(sec){sec.style.display='';});G.querySelectorAll('.category-section a').forEach(function(a){a.classList.remove('search-match','search-dim');});G.querySelectorAll('.cat-tag').forEach(function(t){t.classList.remove('search-dim');});return;}
   G.querySelectorAll('.category-section').forEach(function(sec){
     var tag=sec.querySelector('.cat-tag'),has=!1,catMatch=tag&&tag.textContent.toLowerCase().indexOf(q)!==-1;
-    if(tag&&tag.textContent==='热门'){sec.style.display='none';return;}
+    if(tag&&(tag.textContent==='热门'||tag.textContent==='Hot')){sec.style.display='none';return;}
     sec.style.display='';
     sec.querySelectorAll('a').forEach(function(a){
       if(catMatch||a.textContent.toLowerCase().indexOf(q)!==-1){a.classList.add('search-match');a.classList.remove('search-dim');has=!0;}
