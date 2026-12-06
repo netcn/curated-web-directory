@@ -7,7 +7,7 @@
 - 类型: 网址导航站（主站为纯导航枢纽；功能内容在独立子站）
 
 ## 主要内容
-- 首页: https://netcn.org/ - 69 个中文分类 + 55 个英文分类，1028 条精选链接（996 个唯一站点）
+- 首页: https://netcn.org/ - 80 个中文分类 + 80 个英文分类，895 条精选链接（844 个唯一站点）
 - 免责声明与使用条款: https://netcn.org/disclaimer/
 
 ## 子站
@@ -17,6 +17,6 @@
 - 火烧云: https://sky.netcn.org/ - 晚霞、朝霞、星空、月亮观测指南，覆盖 518 个城市与景区
 
 ## 分类体系
-中文分类: 搜索、智能、视频、社交、电商、出行、资讯、门户、官媒、时政、财经、科技、数码、极客、编程、户外、社区、音乐、论坛、游戏、游媒、直播、影视、影音、播客、体育、阅读、百科、工具、模型、企业、云服、网盘、办公、笔记、翻译、邮箱、金融、证券、投资、银行、保险、旅游、租车、航空、汽车、房产、快递、物流、招聘、生活、美食、健康、医疗、二手、折扣、海淘、百度、设计、摄影、手机、系统、教育、课教、网课、考证、通信、政府、企查
+中文分类: 热门、搜索、AI助手、AI工具、视频、社交、电商、地图导航、交通出行、天气、综合新闻、官媒、时政军事、门户、财经、科技、数码、极客、编程、社区、论坛、阅读、人文阅读、百科、学术、人文探索、游戏、游戏媒体、直播、音乐、影视票务、影音、播客、体育健身、户外、旅游预订、住宿民宿、旅行文化、租车、汽车品牌、汽车媒体、房产、生活服务、装修家居、快递、物流、招聘、美食、健康资讯、医疗问诊、二手、折扣导购、海淘、设计、摄影、影像学习、手机、系统工具、实用工具、开发工具、云服务、网盘、在线文档、办公协作、笔记、翻译、邮箱、金融、证券、投资、银行、保险、教育考试、K12、公开课、网课机构、考证、政务、企业查询、通信
 
-英文分类: Search, Video, Social, Shop, AI, Stream, Chat, News, Media, Tech, Geek, Biz, Music, Forum, Games, Movie, Sports, Finance, Banks, Invest, Pay, Crypto, Health, Wellness, Travel, Food, Life, Fashion, Jobs, Learn, Wiki, Research, PM, Storage, Office, Email, Cloud, Dev, Tools, Design, Photos, Hardware, Hosting, Models, Deals, Cars, Transit, Maps, Weather, Ship, Bus, Air, Security, Image, Money
+英文分类: 热门, Search, AI Chat, AI Models, AI Image, Video, Social, Chat & Meetings, Shop, Regional Shopping, Streaming, Anime, World News, US News, Business News, Tech News, Geek, Entertainment, Music, Forums & Publishing, Games, Game Media, Movie, Sports, Markets & Data, Banks, Invest, Pay, Crypto, Health, Health Authorities, Wellness, Travel Booking, Stays, Experiences, Food Delivery, Recipes, Local Life, Real Estate, Crowdfunding, Fashion, Luxury & Beauty, Jobs, Languages & Learning, Online Courses, Wiki, Research, PM Docs, PM Projects, PM Collaboration, Storage & Office, Email, Cloud, Edge & Hosting, Code Hosting, DevOps, Packages, Dev Tools, Dev Resources, Utility Tools, Design Tools, Design Community, Photos, Hardware Brands, Enterprise IT, Hardware Reviews, Site Builders, Global Marketplaces, Regional Marketplaces, Home & Department, Resale, Car Brands, Car Shopping, Ride Hailing, Flights, Trains & Buses, Airlines, Maps & Weather, Security, Money

@@ -94,7 +94,7 @@
         </nav>
         <span class="nc-foot-note" data-zh="© 2011–2026 netcn.org" data-en="© 2011–2026 netcn.org">© 2011–2026 netcn.org</span>
         <a class="nc-foot-legal" href="/disclaimer/" data-zh="免责声明" data-en="Disclaimer">免责声明</a>
-        <span class="nc-foot-site" data-zh="900+ 站点" data-en="900+ sites">900+ 站点</span>
+        <span class="nc-foot-site" data-zh="800+ 站点" data-en="800+ sites">800+ 站点</span>
     </footer>
 
 <script src="sites.js"></script>
@@ -187,7 +187,7 @@ function R(){
     sec.appendChild(tag);
     
     // Toggle collapse via tag click
-    var collapseKey='nav_collapse_'+cur+'_'+catIdx;
+    var collapseKey='nav20261207_collapse_'+cur+'_'+catIdx;
     var isCollapsed=localStorage.getItem(collapseKey)==='1';
     tag.style.cursor='pointer';
     tag.addEventListener('click',function(){
@@ -198,7 +198,7 @@ function R(){
     });
     
     // Apply saved order
-    var orderKey='nav_order_'+cur+'_'+catIdx;
+    var orderKey='nav20261207_order_'+cur+'_'+catIdx;
     var savedOrder=localStorage.getItem(orderKey);
     var orderedItems;
     if(savedOrder){
@@ -243,16 +243,18 @@ function R(){
     var urls=[];
     sec.querySelectorAll('a').forEach(function(a){urls.push(a.href);});
     var catIdx=Array.from(G.querySelectorAll('.category-section')).indexOf(sec);
-    localStorage.setItem('nav_order_'+cur+'_'+catIdx,JSON.stringify(urls));
+    localStorage.setItem('nav20261207_order_'+cur+'_'+catIdx,JSON.stringify(urls));
   });
   doSearch();
 }
 
 function doSearch(){
   var q=S.value.trim().toLowerCase();
-  if(!q){G.querySelectorAll('.category-section a').forEach(function(a){a.classList.remove('search-match','search-dim');});G.querySelectorAll('.cat-tag').forEach(function(t){t.classList.remove('search-dim');});return;}
+  if(!q){G.querySelectorAll('.category-section').forEach(function(sec){sec.style.display='';});G.querySelectorAll('.category-section a').forEach(function(a){a.classList.remove('search-match','search-dim');});G.querySelectorAll('.cat-tag').forEach(function(t){t.classList.remove('search-dim');});return;}
   G.querySelectorAll('.category-section').forEach(function(sec){
     var tag=sec.querySelector('.cat-tag'),has=!1,catMatch=tag&&tag.textContent.toLowerCase().indexOf(q)!==-1;
+    if(tag&&tag.textContent==='热门'){sec.style.display='none';return;}
+    sec.style.display='';
     sec.querySelectorAll('a').forEach(function(a){
       if(catMatch||a.textContent.toLowerCase().indexOf(q)!==-1){a.classList.add('search-match');a.classList.remove('search-dim');has=!0;}
       else{a.classList.add('search-dim');a.classList.remove('search-match');}
