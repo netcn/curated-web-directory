@@ -7,7 +7,7 @@
 - 类型: 网址导航站（主站为纯导航枢纽；功能内容在独立子站）
 
 ## 主要内容
-- 首页: https://netcn.org/ - 70 个中文分类 + 55 个英文分类，991 条精选链接（965 个唯一站点）
+- 首页: https://netcn.org/ - 69 个中文分类 + 55 个英文分类，1028 条精选链接（996 个唯一站点）
 - 免责声明与使用条款: https://netcn.org/disclaimer/
 
 ## 子站
@@ -17,6 +17,6 @@
 - 火烧云: https://sky.netcn.org/ - 晚霞、朝霞、星空、月亮观测指南，覆盖 518 个城市与景区
 
 ## 分类体系
-中文分类: 搜索、智能、视频、社交、电商、出行、外卖、资讯、门户、官媒、时政、财经、科技、数码、极客、编程、户外、社区、音乐、论坛、游戏、游媒、直播、影视、影音、播客、体育、阅读、百科、工具、模型、企业、云服、网盘、办公、笔记、翻译、邮箱、金融、证券、投资、银行、保险、旅游、租车、航空、汽车、房产、快递、物流、招聘、生活、美食、健康、医疗、二手、折扣、海淘、百度、设计、摄影、手机、系统、教育、课教、网课、考证、通信、政府、企查
+中文分类: 搜索、智能、视频、社交、电商、出行、资讯、门户、官媒、时政、财经、科技、数码、极客、编程、户外、社区、音乐、论坛、游戏、游媒、直播、影视、影音、播客、体育、阅读、百科、工具、模型、企业、云服、网盘、办公、笔记、翻译、邮箱、金融、证券、投资、银行、保险、旅游、租车、航空、汽车、房产、快递、物流、招聘、生活、美食、健康、医疗、二手、折扣、海淘、百度、设计、摄影、手机、系统、教育、课教、网课、考证、通信、政府、企查
 
 英文分类: Search, Video, Social, Shop, AI, Stream, Chat, News, Media, Tech, Geek, Biz, Music, Forum, Games, Movie, Sports, Finance, Banks, Invest, Pay, Crypto, Health, Wellness, Travel, Food, Life, Fashion, Jobs, Learn, Wiki, Research, PM, Storage, Office, Email, Cloud, Dev, Tools, Design, Photos, Hardware, Hosting, Models, Deals, Cars, Transit, Maps, Weather, Ship, Bus, Air, Security, Image, Money

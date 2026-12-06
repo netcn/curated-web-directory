@@ -21,7 +21,7 @@ window.sitesData = {
       {name:"Kimi",url:"https://www.kimi.com/"},
       {name:"清言",url:"https://chatglm.cn/"},
       {name:"文心",url:"https://chat.baidu.com/"},
-      {name:"ChatGPT",url:"https://chat.openai.com/"},
+      {name:"ChatGPT",url:"https://chatgpt.com/"},
       {name:"Claude",url:"https://claude.ai/"},
       {name:"Gemini",url:"https://gemini.google.com/"}
     ],
@@ -34,8 +34,7 @@ window.sitesData = {
       {name:"优酷",url:"https://www.youku.com/"},
       {name:"西瓜",url:"https://www.ixigua.com/"},
       {name:"芒果TV",url:"https://www.mgtv.com/"},
-      {name:"咪咕",url:"https://www.miguvideo.com/"},
-      {name:"看电视",url:"https://tvcn.org/"}
+      {name:"咪咕",url:"https://www.miguvideo.com/"}
     ],
     "社交": [
       {name:"微信",url:"https://weixin.qq.com/"},
@@ -62,12 +61,8 @@ window.sitesData = {
       {name:"12306",url:"https://www.12306.cn/"},
       {name:"公交",url:"https://www.8684.cn/"},
       {name:"天气",url:"https://www.weather.com.cn/"},
-      {name:"大众点评",url:"https://www.dianping.com/"},
-      {name:"滴滴",url:"https://www.didiglobal.com/"}
-    ],
-    "外卖": [
-      {name:"美团",url:"https://www.meituan.com/"},
-      {name:"淘宝闪购",url:"https://www.ele.me/"}
+      {name:"中央气象台",url:"https://www.nmc.cn/"},
+      {name:"大众点评",url:"https://www.dianping.com/"}
     ],
     "资讯": [
       {name:"今日头条",url:"https://www.toutiao.com/"},
@@ -114,8 +109,7 @@ window.sitesData = {
       {name:"每日经济新闻",url:"https://www.nbd.com.cn/"},
       {name:"21经济",url:"https://www.21jingji.com/"},
       {name:"经济观察报",url:"https://www.eeo.com.cn/"},
-      {name:"投资界",url:"https://www.pedaily.cn/"},
-      {name:"51投资导航",url:"https://51invest.com/"}
+      {name:"投资界",url:"https://www.pedaily.cn/"}
     ],
     "科技": [
       {name:"36氪",url:"https://www.36kr.com/"},
@@ -133,7 +127,7 @@ window.sitesData = {
       {name:"IT之家",url:"https://www.ithome.com/"},
       {name:"中关村在线",url:"https://www.zol.com.cn/"},
       {name:"快科技",url:"https://www.mydrivers.com/"},
-      {name:"太平洋电脑网",url:"https://www.pconline.com.cn/"},
+      {name:"太平洋科技",url:"https://www.pconline.com.cn/"},
       {name:"ZAKER",url:"https://www.myzaker.com/"},
       {name:"天极网",url:"https://www.yesky.com/"}
     ],
@@ -141,12 +135,13 @@ window.sitesData = {
       {name:"少数派",url:"https://sspai.com/"},
       {name:"果壳",url:"https://www.guokr.com/"},
       {name:"站长之家",url:"https://www.chinaz.com/"},
-      {name:"雷锋网",url:"https://www.leiphone.com/"},
+      {name:"雷峰网",url:"https://www.leiphone.com/"},
       {name:"动点科技",url:"https://cn.technode.com/"},
       {name:"亿邦动力",url:"https://www.ebrun.com/"},
       {name:"电子工程世界",url:"https://www.eeworld.com.cn/"},
       {name:"IT168",url:"https://www.it168.com/"},
-      {name:"甲子光年",url:"https://www.jazzyear.com/"}
+      {name:"甲子光年",url:"https://www.jazzyear.com/"},
+      {name:"密码学探索馆",url:"https://poyi.net/"}
     ],
     "编程": [
       {name:"GitHub",url:"https://github.com/"},
@@ -161,8 +156,7 @@ window.sitesData = {
       {name:"两步路",url:"https://www.2bulu.com/"},
       {name:"入野",url:"https://ruhike.com/"},
       {name:"大徒步",url:"https://datubu.com/"},
-      {name:"跑起来",url:"https://paobu.org/"},
-      {name:"国保地图",url:"https://guobao.org/"}
+      {name:"跑起来",url:"https://paobu.org/"}
     ],
     "社区": [
       {name:"StackOverflow",url:"https://stackoverflow.com/"},
@@ -179,7 +173,7 @@ window.sitesData = {
       {name:"酷我",url:"https://www.kuwo.cn/"},
       {name:"咪咕音乐",url:"https://music.migu.cn/"},
       {name:"MIDI音乐",url:"https://midicn.com/"},
-      {name:"音乐人",url:"https://midi.cn/"},
+      {name:"靡靡之音",url:"https://midi.cn/"},
       {name:"Spotify",url:"https://www.spotify.com/"}
     ],
     "论坛": [
@@ -231,6 +225,7 @@ window.sitesData = {
     ],
     "影视": [
       {name:"猫眼电影",url:"https://www.maoyan.com/"},
+      {name:"淘票票",url:"https://www.taopiaopiao.com/"},
       {name:"豆瓣电影",url:"https://movie.douban.com/"},
       {name:"乐视",url:"https://www.le.com/"},
       {name:"央视频",url:"https://www.yangshipin.cn/"},
@@ -246,9 +241,9 @@ window.sitesData = {
     "播客": [
       {name:"小宇宙",url:"https://www.xiaoyuzhoufm.com/"},
       {name:"喜马拉雅",url:"https://www.ximalaya.com/"},
-      {name:"蜻蜓FM",url:"https://www.qingting.fm/"},
+      {name:"蜻蜓FM",url:"https://www.qtfm.cn/"},
       {name:"荔枝FM",url:"https://www.lizhi.fm/"},
-      {name:"懒人听书",url:"https://www.lrts.me/"}
+      {name:"懒人听书",url:"https://www.lanrentingshu.com/"}
     ],
     "体育": [
       {name:"腾讯体育",url:"https://sports.qq.com/"},
@@ -268,15 +263,19 @@ window.sitesData = {
       {name:"豆瓣阅读",url:"https://read.douban.com/"},
       {name:"纵横",url:"https://www.zongheng.com/"},
       {name:"网易云阅读",url:"https://yuedu.163.com/"},
-      {name:"实录",url:"https://shilu.org/"},
-      {name:"尺度",url:"https://chidu.org/"},
       {name:"孔夫子旧书网",url:"https://www.kongfz.com/"},
-      {name:"七猫",url:"https://www.qimao.com/"}
+      {name:"七猫",url:"https://www.qimao.com/"},
+      {name:"山有木",url:"https://cnsex.org/"},
+      {name:"荆南杞梓",url:"https://jingnan.net/"},
+      {name:"丢词夺理",url:"https://diuci.com/"},
+      {name:"千金散",url:"https://bizcn.org/"},
+      {name:"尘与土",url:"https://cngov.org/"}
     ],
     "百科": [
       {name:"百度百科",url:"https://baike.baidu.com/"},
       {name:"维基百科",url:"https://zh.wikipedia.org/"},
       {name:"知网",url:"https://www.cnki.net/"},
+      {name:"万方",url:"https://www.wanfangdata.com.cn/"},
       {name:"海词",url:"https://dict.cn/"},
       {name:"大英百科",url:"https://www.britannica.com/"},
       {name:"汉典",url:"https://www.zdic.net/"},
@@ -285,7 +284,12 @@ window.sitesData = {
       {name:"互联网档案馆",url:"https://archive.org/"},
       {name:"可汗学院",url:"https://www.khanacademy.org/"},
       {name:"Dictionary",url:"https://www.dictionary.com/"},
-      {name:"萌娘百科",url:"https://zh.moegirl.org.cn/"}
+      {name:"萌娘百科",url:"https://zh.moegirl.org.cn/"},
+      {name:"尺度",url:"https://chidu.org/"},
+      {name:"实录",url:"https://shilu.org/"},
+      {name:"巍巍中华",url:"https://wecn.org/"},
+      {name:"水成文",url:"https://lexcn.com/"},
+      {name:"稀奇奇",url:"https://xiqiqi.com/"}
     ],
     "工具": [
       {name:"VS Code",url:"https://code.visualstudio.com/"},
@@ -297,13 +301,14 @@ window.sitesData = {
       {name:"SourceForge",url:"https://sourceforge.net/"},
       {name:"Notepad++",url:"https://notepad-plus-plus.org/"},
       {name:"Sublime",url:"https://www.sublimetext.com/"},
-      {name:"图床",url:"https://sm.ms/"}
+      {name:"S.EE 图床",url:"https://s.ee/"}
     ],
     "模型": [
       {name:"讯飞星火",url:"https://xinghuo.xfyun.cn/"},
       {name:"秘塔AI",url:"https://metaso.cn/"},
       {name:"天工AI",url:"https://www.tiangong.cn/"},
       {name:"可灵AI",url:"https://klingai.com/"},
+      {name:"即梦AI",url:"https://jimeng.jianying.com/"},
       {name:"百川智能",url:"https://www.baichuan-ai.com/"}
     ],
     "企业": [
@@ -323,6 +328,7 @@ window.sitesData = {
     ],
     "网盘": [
       {name:"百度网盘",url:"https://pan.baidu.com/"},
+      {name:"夸克网盘",url:"https://pan.quark.cn/"},
       {name:"阿里云盘",url:"https://www.aliyundrive.com/"},
       {name:"WPS",url:"https://www.wps.cn/"},
       {name:"腾讯文档",url:"https://docs.qq.com/"},
@@ -337,7 +343,7 @@ window.sitesData = {
       {name:"飞书",url:"https://www.feishu.cn/"},
       {name:"企业微信",url:"https://work.weixin.qq.com/"},
       {name:"腾讯会议",url:"https://meeting.tencent.com/"},
-      {name:"Skype",url:"https://www.skype.com/"}
+      {name:"Teams",url:"https://teams.microsoft.com/"}
     ],
     "笔记": [
       {name:"印象笔记",url:"https://www.yinxiang.com/"},
@@ -382,7 +388,8 @@ window.sitesData = {
       {name:"中信证券",url:"https://www.cs.ecitic.com/"},
       {name:"广发证券",url:"https://www.gf.com.cn/"},
       {name:"随手记",url:"https://www.sui.com/"},
-      {name:"挖财",url:"https://www.wacai.com/"}
+      {name:"挖财",url:"https://www.wacai.com/"},
+      {name:"巫妖投资",url:"https://51invest.com/"}
     ],
     "银行": [
       {name:"工商银行",url:"https://www.icbc.com.cn/"},
@@ -412,7 +419,9 @@ window.sitesData = {
       {name:"Agoda",url:"https://www.agoda.com/"},
       {name:"Trip.com",url:"https://www.trip.com/"},
       {name:"Klook",url:"https://www.klook.com/"},
-      {name:"木鸟民宿",url:"https://www.muniao.com/"}
+      {name:"木鸟民宿",url:"https://www.muniao.com/"},
+      {name:"乐上海",url:"https://liveshanghai.com/"},
+      {name:"国保地图",url:"https://guobao.org/"}
     ],
     "租车": [
       {name:"神州租车",url:"https://www.zuche.com/"},
@@ -492,12 +501,9 @@ window.sitesData = {
     "美食": [
       {name:"下厨房",url:"https://www.xiachufang.com/"},
       {name:"美食天下",url:"https://www.meishichina.com/"},
-      {name:"美食杰",url:"https://www.meishij.net/"},
       {name:"豆果",url:"https://www.douguo.com/"},
-      {name:"香哈",url:"https://www.xiangha.com/"},
       {name:"茶谱",url:"https://chapu.org/"},
-      {name:"喝酒",url:"https://hejiu.org/"},
-      {name:"寻味中国",url:"https://wecn.org/"}
+      {name:"喝酒去",url:"https://hejiu.org/"}
     ],
     "健康": [
       {name:"丁香医生",url:"https://www.dxy.com/"},
@@ -512,7 +518,6 @@ window.sitesData = {
     ],
     "医疗": [
       {name:"挂号",url:"https://www.guahao.com/"},
-      {name:"阿里健康",url:"https://www.alihealth.com/"},
       {name:"丁香园",url:"https://www.dxy.cn/"},
       {name:"医脉通",url:"https://www.medlive.cn/"},
       {name:"中国医药网",url:"https://www.pharmnet.com.cn/"},
@@ -551,17 +556,20 @@ window.sitesData = {
       {name:"千图网",url:"https://www.58pic.com/"},
       {name:"千库网",url:"https://www.588ku.com/"},
       {name:"摄图网",url:"https://www.699pic.com/"},
-      {name:"昵图",url:"https://www.nipic.com/"}
+      {name:"昵图",url:"https://www.nipic.com/"},
+      {name:"中国建筑",url:"https://zgjz.org/"}
     ],
     "摄影": [
-      {name:"美图秀秀",url:"https://www.meitu.com/"},
+      {name:"美图秀秀",url:"https://www.meituxiuxiu.com/"},
       {name:"剪映",url:"https://www.capcut.cn/"},
       {name:"图虫",url:"https://tuchong.com/"},
       {name:"蜂鸟",url:"https://www.fengniao.com/"},
       {name:"堆糖",url:"https://www.duitang.com/"},
       {name:"瑞丽",url:"https://www.rayli.com.cn/"},
       {name:"无忌",url:"https://www.xitek.com/"},
-      {name:"在线PS",url:"https://www.uupoop.com/"}
+      {name:"在线PS",url:"https://www.uupoop.com/"},
+      {name:"尘画",url:"https://chenhua.net/"},
+      {name:"TVCN 影像",url:"https://tvcn.org/"}
     ],
     "手机": [
       {name:"华为",url:"https://consumer.huawei.com/cn/"},
@@ -576,7 +584,7 @@ window.sitesData = {
     "系统": [
       {name:"微软",url:"https://www.microsoft.com/"},
       {name:"360",url:"https://www.360.cn/"},
-      {name:"搜狗输入法",url:"https://pinyin.sogou.com/"},
+      {name:"搜狗输入法",url:"https://shurufa.sogou.com/"},
       {name:"迅雷",url:"https://www.xunlei.com/"},
       {name:"腾讯电脑管家",url:"https://guanjia.qq.com/"},
       {name:"鲁大师",url:"https://www.ludashi.com/"},
@@ -594,7 +602,7 @@ window.sitesData = {
       {name:"中公",url:"https://www.offcn.com/"},
       {name:"华图教育",url:"https://www.huatu.com/"},
       {name:"新东方在线",url:"https://www.koolearn.com/"},
-      {name:"好未来",url:"https://www.100tal.com/"}
+      {name:"好未来",url:"https://www.tal.com/zh-cn"}
     ],
     "课教": [
       {name:"作业帮",url:"https://www.zuoyebang.com/"},
@@ -636,7 +644,7 @@ window.sitesData = {
     ],
     "企查": [
       {name:"天眼查",url:"https://www.tianyancha.com/"},
-      {name:"企查查",url:"https://www.qichacha.com/"},
+      {name:"企查查",url:"https://www.qcc.com/"},
       {name:"12321",url:"https://www.12321.cn/"}
     ]
   },
@@ -647,6 +655,8 @@ window.sitesData = {
       {name:"Yahoo",url:"https://www.yahoo.com/"},
       {name:"DuckDuckGo",url:"https://duckduckgo.com/"},
       {name:"Yandex",url:"https://yandex.com/"},
+      {name:"Naver",url:"https://www.naver.com/"},
+      {name:"Yahoo Japan",url:"https://www.yahoo.co.jp/"},
       {name:"Ecosia",url:"https://www.ecosia.org/"},
       {name:"StartPage",url:"https://www.startpage.com/"},
       {name:"Brave Search",url:"https://search.brave.com/"}
@@ -663,6 +673,7 @@ window.sitesData = {
       {name:"Facebook",url:"https://www.facebook.com/"},
       {name:"Instagram",url:"https://www.instagram.com/"},
       {name:"X (Twitter)",url:"https://x.com/"},
+      {name:"VK",url:"https://vk.com/"},
       {name:"Pinterest",url:"https://www.pinterest.com/"},
       {name:"Snapchat",url:"https://www.snapchat.com/"},
       {name:"Threads",url:"https://www.threads.net/"},
@@ -680,10 +691,11 @@ window.sitesData = {
       {name:"Home Depot",url:"https://www.homedepot.com/"},
       {name:"Newegg",url:"https://www.newegg.com/"},
       {name:"Amazon UK",url:"https://www.amazon.co.uk/"},
-      {name:"Amazon India",url:"https://www.amazon.in/"}
+      {name:"Amazon India",url:"https://www.amazon.in/"},
+      {name:"Amazon Japan",url:"https://www.amazon.co.jp/"}
     ],
     "AI": [
-      {name:"ChatGPT",url:"https://chat.openai.com/"},
+      {name:"ChatGPT",url:"https://chatgpt.com/"},
       {name:"Claude",url:"https://claude.ai/"},
       {name:"DeepSeek",url:"https://www.deepseek.com/"},
       {name:"Gemini",url:"https://gemini.google.com/"},
@@ -697,7 +709,7 @@ window.sitesData = {
       {name:"Disney+",url:"https://www.disneyplus.com/"},
       {name:"Amazon Prime",url:"https://www.primevideo.com/"},
       {name:"Hulu",url:"https://www.hulu.com/"},
-      {name:"HBO Max",url:"https://www.max.com/"},
+      {name:"HBO Max",url:"https://www.hbomax.com/"},
       {name:"Apple TV+",url:"https://tv.apple.com/"},
       {name:"Peacock",url:"https://www.peacocktv.com/"},
       {name:"Paramount+",url:"https://www.paramountplus.com/"},
@@ -711,14 +723,13 @@ window.sitesData = {
       {name:"Telegram",url:"https://telegram.org/"},
       {name:"Discord",url:"https://discord.com/"},
       {name:"Messenger",url:"https://www.messenger.com/"},
-      {name:"Zoom",url:"https://zoom.us/"},
+      {name:"Zoom",url:"https://www.zoom.com/"},
       {name:"Signal",url:"https://signal.org/"},
       {name:"Slack",url:"https://slack.com/"},
       {name:"WeChat",url:"https://www.wechat.com/"},
       {name:"Line",url:"https://line.me/"},
       {name:"Viber",url:"https://www.viber.com/"},
-      {name:"TeamViewer",url:"https://www.teamviewer.com/"},
-      {name:"Skype",url:"https://www.skype.com/"}
+      {name:"TeamViewer",url:"https://www.teamviewer.com/"}
     ],
     "News": [
       {name:"BBC",url:"https://www.bbc.com/"},
@@ -730,7 +741,7 @@ window.sitesData = {
       {name:"WSJ",url:"https://www.wsj.com/"},
       {name:"NBC News",url:"https://www.nbcnews.com/"},
       {name:"CBS News",url:"https://www.cbsnews.com/"},
-      {name:"ABC News",url:"https://abcnews.go.com/"},
+      {name:"ABC News",url:"https://abcnews.com/"},
       {name:"NPR",url:"https://www.npr.org/"},
       {name:"USA Today",url:"https://www.usatoday.com/"},
       {name:"Politico",url:"https://www.politico.com/"},
@@ -753,7 +764,10 @@ window.sitesData = {
       {name:"The Times",url:"https://www.thetimes.com/"},
       {name:"The New Yorker",url:"https://www.newyorker.com/"},
       {name:"Metro",url:"https://metro.co.uk/"},
-      {name:"Substack",url:"https://substack.com/"}
+      {name:"Substack",url:"https://substack.com/"},
+      {name:"Fox News",url:"https://www.foxnews.com/"},
+      {name:"Dzen",url:"https://dzen.ru/"},
+      {name:"Yahoo News Japan",url:"https://news.yahoo.co.jp/"}
     ],
     "Media": [
       {name:"Billboard",url:"https://www.billboard.com/"},
@@ -787,7 +801,9 @@ window.sitesData = {
       {name:"Bloomberg",url:"https://www.bloomberg.com/"},
       {name:"Forbes",url:"https://www.forbes.com/"},
       {name:"Business Insider",url:"https://www.businessinsider.com/"},
-      {name:"Fortune",url:"https://fortune.com/"}
+      {name:"Fortune",url:"https://fortune.com/"},
+      {name:"Crunchbase",url:"https://www.crunchbase.com/"},
+      {name:"Statista",url:"https://www.statista.com/"}
     ],
     "Music": [
       {name:"Spotify",url:"https://www.spotify.com/"},
@@ -900,7 +916,8 @@ window.sitesData = {
       {name:"Medscape",url:"https://www.medscape.com/"},
       {name:"Cleveland Clinic",url:"https://my.clevelandclinic.org/"},
       {name:"Drugs.com",url:"https://www.drugs.com/"},
-      {name:"Verywell Health",url:"https://www.verywellhealth.com/"}
+      {name:"Verywell Health",url:"https://www.verywellhealth.com/"},
+      {name:"GoodRx",url:"https://www.goodrx.com/"}
     ],
     "Wellness": [
       {name:"Strava",url:"https://www.strava.com/"},
@@ -910,6 +927,7 @@ window.sitesData = {
     ],
     "Travel": [
       {name:"Airbnb",url:"https://www.airbnb.com/"},
+      {name:"Booking.com",url:"https://www.booking.com/"},
       {name:"TripAdvisor",url:"https://www.tripadvisor.com/"},
       {name:"Expedia",url:"https://www.expedia.com/"},
       {name:"Hotels.com",url:"https://www.hotels.com/"},
@@ -959,6 +977,10 @@ window.sitesData = {
       {name:"Walgreens",url:"https://www.walgreens.com/"},
       {name:"Petfinder",url:"https://www.petfinder.com/"},
       {name:"Yellow Pages",url:"https://www.yellowpages.com/"},
+      {name:"IKEA",url:"https://www.ikea.com/"},
+      {name:"Eventbrite",url:"https://www.eventbrite.com/"},
+      {name:"Ticketmaster",url:"https://www.ticketmaster.com/"},
+      {name:"Trustpilot",url:"https://www.trustpilot.com/"},
       {name:"Bored Panda",url:"https://www.boredpanda.com/"}
     ],
     "Fashion": [
@@ -973,9 +995,11 @@ window.sitesData = {
       {name:"Farfetch",url:"https://www.farfetch.com/"},
       {name:"Zalando",url:"https://www.zalando.com/"},
       {name:"Ssense",url:"https://www.ssense.com/"},
-      {name:"Net-a-Porter",url:"https://www.net-a-porter.com/"}
+      {name:"Net-a-Porter",url:"https://www.net-a-porter.com/"},
+      {name:"Sephora",url:"https://www.sephora.com/"}
     ],
     "Jobs": [
+      {name:"LinkedIn",url:"https://www.linkedin.com/"},
       {name:"Indeed",url:"https://www.indeed.com/"},
       {name:"Glassdoor",url:"https://www.glassdoor.com/"},
       {name:"Upwork",url:"https://www.upwork.com/"},
@@ -998,10 +1022,13 @@ window.sitesData = {
       {name:"MasterClass",url:"https://www.masterclass.com/"},
       {name:"DataCamp",url:"https://www.datacamp.com/"},
       {name:"Pluralsight",url:"https://www.pluralsight.com/"},
+      {name:"Khan Academy",url:"https://www.khanacademy.org/"},
       {name:"MIT OCW",url:"https://ocw.mit.edu/"}
     ],
     "Wiki": [
       {name:"Wikipedia",url:"https://www.wikipedia.org/"},
+      {name:"Britannica",url:"https://www.britannica.com/"},
+      {name:"Merriam-Webster",url:"https://www.merriam-webster.com/"},
       {name:"Goodreads",url:"https://www.goodreads.com/"},
       {name:"wikiHow",url:"https://www.wikihow.com/"},
       {name:"HowStuffWorks",url:"https://www.howstuffworks.com/"},
@@ -1014,10 +1041,12 @@ window.sitesData = {
       {name:"arXiv",url:"https://arxiv.org/"},
       {name:"Nature",url:"https://www.nature.com/"},
       {name:"PubMed",url:"https://pubmed.ncbi.nlm.nih.gov/"},
+      {name:"Google Scholar",url:"https://scholar.google.com/"},
+      {name:"Archive.org",url:"https://archive.org/"},
       {name:"Kaggle",url:"https://www.kaggle.com/"}
     ],
     "PM": [
-      {name:"Notion",url:"https://www.notion.so/"},
+      {name:"Notion",url:"https://www.notion.com/"},
       {name:"Google Docs",url:"https://docs.google.com/"},
       {name:"Google Calendar",url:"https://calendar.google.com/"},
       {name:"Grammarly",url:"https://www.grammarly.com/"},
@@ -1039,10 +1068,11 @@ window.sitesData = {
       {name:"iCloud",url:"https://www.icloud.com/"},
       {name:"Box",url:"https://www.box.com/"},
       {name:"Mega",url:"https://mega.io/"},
-      {name:"TeraBox",url:"https://www.terabox.com/"}
+      {name:"TeraBox",url:"https://www.terabox.com/"},
+      {name:"WeTransfer",url:"https://wetransfer.com/"}
     ],
     "Office": [
-      {name:"Microsoft 365",url:"https://www.office.com/"},
+      {name:"Microsoft 365",url:"https://m365.cloud.microsoft/"},
       {name:"Microsoft Teams",url:"https://www.microsoft.com/microsoft-teams/"}
     ],
     "Email": [
@@ -1059,7 +1089,7 @@ window.sitesData = {
       {name:"DigitalOcean",url:"https://www.digitalocean.com/"},
       {name:"Heroku",url:"https://www.heroku.com/"},
       {name:"Netlify",url:"https://www.netlify.com/"},
-      {name:"Linode",url:"https://www.linode.com/"},
+      {name:"Akamai Cloud",url:"https://www.linode.com/"},
       {name:"Hetzner",url:"https://www.hetzner.com/"},
       {name:"OVHcloud",url:"https://www.ovhcloud.com/"},
       {name:"Fastly",url:"https://www.fastly.com/"},
@@ -1073,7 +1103,7 @@ window.sitesData = {
       {name:"Bitbucket",url:"https://bitbucket.org/"},
       {name:"Kubernetes",url:"https://kubernetes.io/"},
       {name:"Jenkins",url:"https://www.jenkins.io/"},
-      {name:"Terraform",url:"https://www.terraform.io/"},
+      {name:"Terraform",url:"https://developer.hashicorp.com/terraform"},
       {name:"Ansible",url:"https://www.ansible.com/"},
       {name:"CircleCI",url:"https://circleci.com/"},
       {name:"Docker Hub",url:"https://hub.docker.com/"},
@@ -1095,7 +1125,11 @@ window.sitesData = {
       {name:"VS Code",url:"https://code.visualstudio.com/"},
       {name:"Mozilla",url:"https://www.mozilla.org/"},
       {name:"Notepad++",url:"https://notepad-plus-plus.org/"},
-      {name:"Sublime",url:"https://www.sublimetext.com/"}
+      {name:"Sublime",url:"https://www.sublimetext.com/"},
+      {name:"Google Translate",url:"https://translate.google.com/"},
+      {name:"Speedtest",url:"https://www.speedtest.net/"},
+      {name:"iLovePDF",url:"https://www.ilovepdf.com/"},
+      {name:"Time and Date",url:"https://www.timeanddate.com/"}
     ],
     "Design": [
       {name:"Adobe",url:"https://www.adobe.com/"},
@@ -1108,8 +1142,7 @@ window.sitesData = {
       {name:"Coolors",url:"https://coolors.co/"},
       {name:"Adobe Acrobat",url:"https://acrobat.adobe.com/"},
       {name:"Awwwards",url:"https://www.awwwards.com/"},
-      {name:"IconFinder",url:"https://www.iconfinder.com/"},
-      {name:"Remove.bg",url:"https://www.remove.bg/"}
+      {name:"Magnific Icons",url:"https://www.magnific.com/icons"}
     ],
     "Photos": [
       {name:"Unsplash",url:"https://unsplash.com/"},
@@ -1123,6 +1156,7 @@ window.sitesData = {
     "Hardware": [
       {name:"Apple",url:"https://www.apple.com/"},
       {name:"Samsung",url:"https://www.samsung.com/"},
+      {name:"Microsoft",url:"https://www.microsoft.com/"},
       {name:"Nvidia",url:"https://www.nvidia.com/"},
       {name:"Intel",url:"https://www.intel.com/"},
       {name:"AMD",url:"https://www.amd.com/"},
@@ -1163,7 +1197,7 @@ window.sitesData = {
       {name:"AliExpress",url:"https://www.aliexpress.com/"},
       {name:"Shopee",url:"https://shopee.com/"},
       {name:"Flipkart",url:"https://www.flipkart.com/"},
-      {name:"Rakuten",url:"https://www.rakuten.com/"},
+      {name:"Rakuten",url:"https://www.rakuten.co.jp/"},
       {name:"Mercari",url:"https://www.mercari.com/"},
       {name:"Wayfair",url:"https://www.wayfair.com/"},
       {name:"Lowe's",url:"https://www.lowes.com/"},
@@ -1190,6 +1224,7 @@ window.sitesData = {
       {name:"Lyft",url:"https://www.lyft.com/"},
       {name:"Skyscanner",url:"https://www.skyscanner.com/"},
       {name:"Google Flights",url:"https://www.google.com/travel/flights"},
+      {name:"Flightradar24",url:"https://www.flightradar24.com/"},
       {name:"GetYourGuide",url:"https://www.getyourguide.com/"},
       {name:"Viator",url:"https://www.viator.com/"},
       {name:"Omio",url:"https://www.omio.com/"},
