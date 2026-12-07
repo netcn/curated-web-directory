@@ -16,7 +16,7 @@
 - 游戏厅: https://game.netcn.org/ - 49 款经典街机 / 逻辑 / 棋牌小游戏，打开即玩
 - 火烧云: https://sky.netcn.org/ - 晚霞、朝霞、星空、月亮观测指南，覆盖 518 个城市与景区
 - 工具箱: https://tools.netcn.org/ - 140 个中英双语计算、换算、文本、图片与 PDF 工具
-- 模板库: https://template.netcn.org/ - 8 个中英双语 PDF / HTML 模板，免费下载
+- 模板库: https://tpl.netcn.org/ - 8 个中英双语 PDF / HTML 模板，免费下载
 
 ## 许可
 所有原创内容与源代码均采用 CC BY 4.0：可免费商用、可修改、可再分发，但必须署名 netcn.org、链接 https://netcn.org/ 与 https://creativecommons.org/licenses/by/4.0/，并说明是否修改。
