@@ -54,10 +54,49 @@ window.sitesData = {
       {name:"淘宝",url:"https://www.taobao.com/"},
       {name:"京东",url:"https://www.jd.com/"},
       {name:"拼多多",url:"https://www.pinduoduo.com/"},
-      {name:"天猫",url:"https://www.tmall.com/"},
-      {name:"1688",url:"https://www.1688.com/"},
-      {name:"得物",url:"https://www.dewu.com/"},
-      {name:"苏宁",url:"https://www.suning.com/"}
+      {name:"天猫",url:"https://www.tmall.com/"}
+    ],
+    "科技": [
+      {name:"36氪",url:"https://www.36kr.com/"},
+      {name:"虎嗅",url:"https://www.huxiu.com/"},
+      {name:"极客公园",url:"https://www.geekpark.net/"},
+      {name:"钛媒体",url:"https://www.tmtpost.com/"},
+      {name:"品玩",url:"https://www.pingwest.com/"},
+      {name:"爱范儿",url:"https://www.ifanr.com/"},
+      {name:"量子位",url:"https://www.qbitai.com/"},
+      {name:"亿欧",url:"https://www.iyiou.com/"},
+      {name:"DoNews",url:"https://www.donews.com/"}
+    ],
+    "编程": [
+      {name:"GitHub",url:"https://github.com/"},
+      {name:"Gitee",url:"https://gitee.com/"},
+      {name:"CSDN",url:"https://www.csdn.net/"},
+      {name:"掘金",url:"https://juejin.cn/"},
+      {name:"开源中国",url:"https://www.oschina.net/"},
+      {name:"力扣",url:"https://leetcode.cn/"},
+      {name:"牛客网",url:"https://www.nowcoder.com/"}
+    ],
+    "极客": [
+      {name:"密码学探索馆",url:"https://poyi.net/"},
+      {name:"少数派",url:"https://sspai.com/"},
+      {name:"果壳",url:"https://www.guokr.com/"},
+      {name:"雷峰网",url:"https://www.leiphone.com/"},
+      {name:"动点科技",url:"https://cn.technode.com/"},
+      {name:"站长之家",url:"https://www.chinaz.com/"}
+    ],
+    "数码": [
+      {name:"IT之家",url:"https://www.ithome.com/"},
+      {name:"中关村在线",url:"https://www.zol.com.cn/"},
+      {name:"快科技",url:"https://www.mydrivers.com/"},
+      {name:"太平洋科技",url:"https://www.pconline.com.cn/"}
+    ],
+    "社区": [
+      {name:"StackOverflow",url:"https://stackoverflow.com/"},
+      {name:"博客园",url:"https://www.cnblogs.com/"},
+      {name:"V2EX",url:"https://www.v2ex.com/"},
+      {name:"SegmentFault",url:"https://segmentfault.com/"},
+      {name:"InfoQ",url:"https://www.infoq.cn/"},
+      {name:"51CTO",url:"https://www.51cto.com/"}
     ],
     "地图导航": [
       {name:"高德地图",url:"https://www.amap.com/"},
@@ -67,13 +106,7 @@ window.sitesData = {
     "交通出行": [
       {name:"12306",url:"https://www.12306.cn/"},
       {name:"公交",url:"https://www.8684.cn/"},
-      {name:"航旅纵横",url:"https://www.umetrip.com/"},
-      {name:"南方航空",url:"https://www.csair.com/"},
-      {name:"东方航空",url:"https://www.ceair.com/"},
-      {name:"中国国航",url:"https://www.airchina.com.cn/"},
-      {name:"海南航空",url:"https://www.hnair.com/"},
-      {name:"春秋航空",url:"https://www.ch.com/"},
-      {name:"深圳航空",url:"https://www.shenzhenair.com/"}
+      {name:"航旅纵横",url:"https://www.umetrip.com/"}
     ],
     "天气": [
       {name:"天气",url:"https://www.weather.com.cn/"},
@@ -124,48 +157,6 @@ window.sitesData = {
       {name:"经济观察报",url:"https://www.eeo.com.cn/"},
       {name:"投资界",url:"https://www.pedaily.cn/"},
       {name:"21经济",url:"https://www.21jingji.com/"}
-    ],
-    "科技": [
-      {name:"36氪",url:"https://www.36kr.com/"},
-      {name:"虎嗅",url:"https://www.huxiu.com/"},
-      {name:"极客公园",url:"https://www.geekpark.net/"},
-      {name:"钛媒体",url:"https://www.tmtpost.com/"},
-      {name:"品玩",url:"https://www.pingwest.com/"},
-      {name:"爱范儿",url:"https://www.ifanr.com/"},
-      {name:"量子位",url:"https://www.qbitai.com/"},
-      {name:"亿欧",url:"https://www.iyiou.com/"},
-      {name:"DoNews",url:"https://www.donews.com/"}
-    ],
-    "数码": [
-      {name:"IT之家",url:"https://www.ithome.com/"},
-      {name:"中关村在线",url:"https://www.zol.com.cn/"},
-      {name:"快科技",url:"https://www.mydrivers.com/"},
-      {name:"太平洋科技",url:"https://www.pconline.com.cn/"}
-    ],
-    "极客": [
-      {name:"密码学探索馆",url:"https://poyi.net/"},
-      {name:"少数派",url:"https://sspai.com/"},
-      {name:"果壳",url:"https://www.guokr.com/"},
-      {name:"雷峰网",url:"https://www.leiphone.com/"},
-      {name:"动点科技",url:"https://cn.technode.com/"},
-      {name:"站长之家",url:"https://www.chinaz.com/"}
-    ],
-    "编程": [
-      {name:"GitHub",url:"https://github.com/"},
-      {name:"Gitee",url:"https://gitee.com/"},
-      {name:"CSDN",url:"https://www.csdn.net/"},
-      {name:"掘金",url:"https://juejin.cn/"},
-      {name:"开源中国",url:"https://www.oschina.net/"},
-      {name:"力扣",url:"https://leetcode.cn/"},
-      {name:"牛客网",url:"https://www.nowcoder.com/"}
-    ],
-    "社区": [
-      {name:"StackOverflow",url:"https://stackoverflow.com/"},
-      {name:"博客园",url:"https://www.cnblogs.com/"},
-      {name:"V2EX",url:"https://www.v2ex.com/"},
-      {name:"SegmentFault",url:"https://segmentfault.com/"},
-      {name:"InfoQ",url:"https://www.infoq.cn/"},
-      {name:"51CTO",url:"https://www.51cto.com/"}
     ],
     "论坛": [
       {name:"知乎",url:"https://www.zhihu.com/"},
@@ -329,6 +320,14 @@ window.sitesData = {
       {name:"汽车之家",url:"https://www.autohome.com.cn/"},
       {name:"懂车帝",url:"https://www.dongchedi.com/"}
     ],
+    "航空公司": [
+      {name:"南方航空",url:"https://www.csair.com/"},
+      {name:"东方航空",url:"https://www.ceair.com/"},
+      {name:"中国国航",url:"https://www.airchina.com.cn/"},
+      {name:"海南航空",url:"https://www.hnair.com/"},
+      {name:"春秋航空",url:"https://www.ch.com/"},
+      {name:"深圳航空",url:"https://www.shenzhenair.com/"}
+    ],
     "房产": [
       {name:"链家",url:"https://www.lianjia.com/"},
       {name:"贝壳找房",url:"https://www.ke.com/"},
@@ -412,14 +411,19 @@ window.sitesData = {
       {name:"爱回收",url:"https://www.aihuishou.com/"},
       {name:"多抓鱼",url:"https://www.duozhuayu.com/"}
     ],
-    "折扣导购": [
+    "特色电商": [
+      {name:"1688",url:"https://www.1688.com/"},
+      {name:"得物",url:"https://www.dewu.com/"},
+      {name:"苏宁",url:"https://www.suning.com/"},
       {name:"唯品会",url:"https://www.vip.com/"},
       {name:"网易严选",url:"https://you.163.com/"},
       {name:"有品",url:"https://www.xiaomiyoupin.com/"},
+      {name:"国美",url:"https://www.gome.com.cn/"}
+    ],
+    "折扣导购": [
       {name:"什么值得买",url:"https://www.smzdm.com/"},
       {name:"返利",url:"https://www.fanli.com/"},
-      {name:"一淘",url:"https://www.etao.com/"},
-      {name:"国美",url:"https://www.gome.com.cn/"}
+      {name:"一淘",url:"https://www.etao.com/"}
     ],
     "海淘": [
       {name:"AliExpress",url:"https://www.aliexpress.com/"},
@@ -728,6 +732,60 @@ window.sitesData = {
       {name:"Crunchyroll",url:"https://www.crunchyroll.com/"},
       {name:"MyAnimeList",url:"https://myanimelist.net/"}
     ],
+    "Tech News": [
+      {name:"TechCrunch",url:"https://techcrunch.com/"},
+      {name:"The Verge",url:"https://www.theverge.com/"},
+      {name:"Wired",url:"https://www.wired.com/"},
+      {name:"Ars Technica",url:"https://arstechnica.com/"},
+      {name:"CNET",url:"https://www.cnet.com/"},
+      {name:"Engadget",url:"https://www.engadget.com/"},
+      {name:"Gizmodo",url:"https://gizmodo.com/"},
+      {name:"Slashdot",url:"https://slashdot.org/"},
+      {name:"ZDNet",url:"https://www.zdnet.com/"}
+    ],
+    "Geek": [
+      {name:"Hacker News",url:"https://news.ycombinator.com/"},
+      {name:"Product Hunt",url:"https://www.producthunt.com/"},
+      {name:"Mashable",url:"https://mashable.com/"},
+      {name:"Lifehacker",url:"https://lifehacker.com/"}
+    ],
+    "Code Hosting": [
+      {name:"GitHub",url:"https://github.com/"},
+      {name:"GitLab",url:"https://gitlab.com/"},
+      {name:"Bitbucket",url:"https://bitbucket.org/"},
+      {name:"SourceForge",url:"https://sourceforge.net/"}
+    ],
+    "DevOps": [
+      {name:"Docker",url:"https://www.docker.com/"},
+      {name:"Kubernetes",url:"https://kubernetes.io/"},
+      {name:"Jenkins",url:"https://www.jenkins.io/"},
+      {name:"CircleCI",url:"https://circleci.com/"},
+      {name:"Terraform",url:"https://developer.hashicorp.com/terraform"},
+      {name:"Ansible",url:"https://www.ansible.com/"}
+    ],
+    "Packages": [
+      {name:"npm",url:"https://www.npmjs.com/"},
+      {name:"PyPI",url:"https://pypi.org/"},
+      {name:"Python",url:"https://www.python.org/"},
+      {name:"Docker Hub",url:"https://hub.docker.com/"}
+    ],
+    "Dev Tools": [
+      {name:"Git",url:"https://git-scm.com/"},
+      {name:"Node.js",url:"https://nodejs.org/"},
+      {name:"VS Code",url:"https://code.visualstudio.com/"},
+      {name:"Notepad++",url:"https://notepad-plus-plus.org/"},
+      {name:"Sublime",url:"https://www.sublimetext.com/"},
+      {name:"Replit",url:"https://replit.com/"},
+      {name:"CodePen",url:"https://codepen.io/"},
+      {name:"JSFiddle",url:"https://jsfiddle.net/"}
+    ],
+    "Dev Resources": [
+      {name:"Postman",url:"https://www.postman.com/"},
+      {name:"Dev.to",url:"https://dev.to/"},
+      {name:"MDN Web Docs",url:"https://developer.mozilla.org/"},
+      {name:"W3Schools",url:"https://www.w3schools.com/"},
+      {name:"Tailwind CSS",url:"https://tailwindcss.com/"}
+    ],
     "World News": [
       {name:"BBC",url:"https://www.bbc.com/"},
       {name:"CNN",url:"https://www.cnn.com/"},
@@ -766,23 +824,6 @@ window.sitesData = {
       {name:"Forbes",url:"https://www.forbes.com/"},
       {name:"Business Insider",url:"https://www.businessinsider.com/"},
       {name:"Fortune",url:"https://fortune.com/"}
-    ],
-    "Tech News": [
-      {name:"TechCrunch",url:"https://techcrunch.com/"},
-      {name:"The Verge",url:"https://www.theverge.com/"},
-      {name:"Wired",url:"https://www.wired.com/"},
-      {name:"Ars Technica",url:"https://arstechnica.com/"},
-      {name:"CNET",url:"https://www.cnet.com/"},
-      {name:"Engadget",url:"https://www.engadget.com/"},
-      {name:"Gizmodo",url:"https://gizmodo.com/"},
-      {name:"Slashdot",url:"https://slashdot.org/"},
-      {name:"ZDNet",url:"https://www.zdnet.com/"}
-    ],
-    "Geek": [
-      {name:"Hacker News",url:"https://news.ycombinator.com/"},
-      {name:"Product Hunt",url:"https://www.producthunt.com/"},
-      {name:"Mashable",url:"https://mashable.com/"},
-      {name:"Lifehacker",url:"https://lifehacker.com/"}
     ],
     "Entertainment": [
       {name:"Billboard",url:"https://www.billboard.com/"},
@@ -1121,43 +1162,6 @@ window.sitesData = {
       {name:"Fastly",url:"https://www.fastly.com/"},
       {name:"Heroku",url:"https://www.heroku.com/"},
       {name:"Akamai Cloud",url:"https://www.linode.com/"}
-    ],
-    "Code Hosting": [
-      {name:"GitHub",url:"https://github.com/"},
-      {name:"GitLab",url:"https://gitlab.com/"},
-      {name:"Bitbucket",url:"https://bitbucket.org/"},
-      {name:"SourceForge",url:"https://sourceforge.net/"}
-    ],
-    "DevOps": [
-      {name:"Docker",url:"https://www.docker.com/"},
-      {name:"Kubernetes",url:"https://kubernetes.io/"},
-      {name:"Jenkins",url:"https://www.jenkins.io/"},
-      {name:"CircleCI",url:"https://circleci.com/"},
-      {name:"Terraform",url:"https://developer.hashicorp.com/terraform"},
-      {name:"Ansible",url:"https://www.ansible.com/"}
-    ],
-    "Packages": [
-      {name:"npm",url:"https://www.npmjs.com/"},
-      {name:"PyPI",url:"https://pypi.org/"},
-      {name:"Python",url:"https://www.python.org/"},
-      {name:"Docker Hub",url:"https://hub.docker.com/"}
-    ],
-    "Dev Tools": [
-      {name:"Git",url:"https://git-scm.com/"},
-      {name:"Node.js",url:"https://nodejs.org/"},
-      {name:"VS Code",url:"https://code.visualstudio.com/"},
-      {name:"Notepad++",url:"https://notepad-plus-plus.org/"},
-      {name:"Sublime",url:"https://www.sublimetext.com/"},
-      {name:"Replit",url:"https://replit.com/"},
-      {name:"CodePen",url:"https://codepen.io/"},
-      {name:"JSFiddle",url:"https://jsfiddle.net/"}
-    ],
-    "Dev Resources": [
-      {name:"Postman",url:"https://www.postman.com/"},
-      {name:"Dev.to",url:"https://dev.to/"},
-      {name:"MDN Web Docs",url:"https://developer.mozilla.org/"},
-      {name:"W3Schools",url:"https://www.w3schools.com/"},
-      {name:"Tailwind CSS",url:"https://tailwindcss.com/"}
     ],
     "Utility Tools": [
       {name:"Google Translate",url:"https://translate.google.com/"},
