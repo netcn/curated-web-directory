@@ -1,17 +1,5 @@
 window.sitesData = {
   zh: {
-    "热门": [
-      {name:"百度",url:"https://www.baidu.com/"},
-      {name:"微信",url:"https://weixin.qq.com/"},
-      {name:"淘宝",url:"https://www.taobao.com/"},
-      {name:"京东",url:"https://www.jd.com/"},
-      {name:"拼多多",url:"https://www.pinduoduo.com/"},
-      {name:"抖音",url:"https://www.douyin.com/"},
-      {name:"哔哩哔哩",url:"https://www.bilibili.com/"},
-      {name:"微博",url:"https://weibo.com/"},
-      {name:"小红书",url:"https://www.xiaohongshu.com/"},
-      {name:"知乎",url:"https://www.zhihu.com/"}
-    ],
     "搜索": [
       {name:"百度",url:"https://www.baidu.com/"},
       {name:"必应",url:"https://cn.bing.com/"},
@@ -33,10 +21,10 @@ window.sitesData = {
       {name:"ChatGPT",url:"https://chatgpt.com/"}
     ],
     "AI工具": [
+      {name:"投机取巧",url:"https://specul.com/"},
       {name:"Claude",url:"https://claude.ai/"},
       {name:"Gemini",url:"https://gemini.google.com/"},
       {name:"Qwen",url:"https://chat.qwen.ai/"},
-      {name:"推演",url:"https://specul.com/"},
       {name:"秘塔AI",url:"https://metaso.cn/"},
       {name:"天工AI",url:"https://www.tiangong.cn/"},
       {name:"可灵AI",url:"https://klingai.com/"},
@@ -599,18 +587,6 @@ window.sitesData = {
     ]
   },
   en: {
-    "Hot": [
-      {name:"Google",url:"https://www.google.com/"},
-      {name:"YouTube",url:"https://www.youtube.com/"},
-      {name:"Facebook",url:"https://www.facebook.com/"},
-      {name:"Instagram",url:"https://www.instagram.com/"},
-      {name:"ChatGPT",url:"https://chatgpt.com/"},
-      {name:"X (Twitter)",url:"https://x.com/"},
-      {name:"Reddit",url:"https://www.reddit.com/"},
-      {name:"Amazon",url:"https://www.amazon.com/"},
-      {name:"TikTok",url:"https://www.tiktok.com/"},
-      {name:"Wikipedia",url:"https://www.wikipedia.org/"}
-    ],
     "Search": [
       {name:"Google",url:"https://www.google.com/"},
       {name:"Bing",url:"https://www.bing.com/"},
@@ -638,7 +614,8 @@ window.sitesData = {
       {name:"Cohere",url:"https://cohere.com/"},
       {name:"Character.ai",url:"https://character.ai/"},
       {name:"Replicate",url:"https://replicate.com/"},
-      {name:"OpenRouter",url:"https://openrouter.ai/"}
+      {name:"OpenRouter",url:"https://openrouter.ai/"},
+      {name:"Specul",url:"https://specul.com/en/"}
     ],
     "AI Image": [
       {name:"Midjourney",url:"https://www.midjourney.com/"},
@@ -758,7 +735,9 @@ window.sitesData = {
       {name:"SoundCloud",url:"https://soundcloud.com/"},
       {name:"Bandcamp",url:"https://bandcamp.com/"},
       {name:"Genius",url:"https://genius.com/"},
-      {name:"Discogs",url:"https://www.discogs.com/"}
+      {name:"Discogs",url:"https://www.discogs.com/"},
+      {name:"Midi",url:"https://midi.cn/"},
+      {name:"midicn",url:"https://midicn.com/en/"}
     ],
     "Forums & Publishing": [
       {name:"Reddit",url:"https://www.reddit.com/"},
@@ -767,6 +746,20 @@ window.sitesData = {
       {name:"Medium",url:"https://medium.com/"},
       {name:"Substack",url:"https://substack.com/"},
       {name:"Scribd",url:"https://www.scribd.com/"}
+    ],
+    "Humanities Reading": [
+      {name:"A Thousand Gold",url:"https://bizcn.org/en/"},
+      {name:"Dust and Soil",url:"https://cngov.org/en/"},
+      {name:"Shan You Mu",url:"https://cnsex.org/en/"},
+      {name:"Jingnan Qizi",url:"https://jingnan.net/"}
+    ],
+    "Humanities": [
+      {name:"MAGNITUDE",url:"https://chidu.org/en/"},
+      {name:"Shilu",url:"https://shilu.org/en/"},
+      {name:"Weiwei Zhonghua",url:"https://wecn.org/"},
+      {name:"Lexcn",url:"https://lexcn.com/"},
+      {name:"XIQIQI",url:"https://xiqiqi.com/en/"},
+      {name:"Chinese Architecture",url:"https://zgjz.org/"}
     ],
     "Games": [
       {name:"Roblox",url:"https://www.roblox.com/"},
@@ -825,7 +818,8 @@ window.sitesData = {
       {name:"Fidelity",url:"https://www.fidelity.com/"},
       {name:"Charles Schwab",url:"https://www.schwab.com/"},
       {name:"JPMorgan Chase",url:"https://www.jpmorganchase.com/"},
-      {name:"Goldman Sachs",url:"https://www.goldmansachs.com/"}
+      {name:"Goldman Sachs",url:"https://www.goldmansachs.com/"},
+      {name:"51Invest",url:"https://51invest.com/en/"}
     ],
     "Pay": [
       {name:"PayPal",url:"https://www.paypal.com/"},
@@ -863,7 +857,12 @@ window.sitesData = {
       {name:"Strava",url:"https://www.strava.com/"},
       {name:"MyFitnessPal",url:"https://www.myfitnesspal.com/"},
       {name:"Calm",url:"https://www.calm.com/"},
-      {name:"Headspace",url:"https://www.headspace.com/"}
+      {name:"Headspace",url:"https://www.headspace.com/"},
+      {name:"RUNUP",url:"https://paobu.org/en/"}
+    ],
+    "Outdoors": [
+      {name:"Datubu",url:"https://datubu.com/"},
+      {name:"Ruhike",url:"https://ruhike.com/"}
     ],
     "Travel Booking": [
       {name:"Booking.com",url:"https://www.booking.com/"},
@@ -887,6 +886,10 @@ window.sitesData = {
       {name:"AllTrails",url:"https://www.alltrails.com/"},
       {name:"Atlas Obscura",url:"https://www.atlasobscura.com/"}
     ],
+    "Cultural Travel": [
+      {name:"LIVE IN SHANGHAI",url:"https://liveshanghai.com/en/"},
+      {name:"Guobao Map",url:"https://guobao.org/?lang=en"}
+    ],
     "Food Delivery": [
       {name:"Uber Eats",url:"https://www.ubereats.com/"},
       {name:"DoorDash",url:"https://www.doordash.com/"},
@@ -897,11 +900,13 @@ window.sitesData = {
       {name:"OpenTable",url:"https://www.opentable.com/"},
       {name:"Zomato",url:"https://www.zomato.com/"}
     ],
-    "Recipes": [
+    "Food & Drink": [
       {name:"Food Network",url:"https://www.foodnetwork.com/"},
       {name:"Allrecipes",url:"https://www.allrecipes.com/"},
       {name:"Tasty",url:"https://tasty.co/"},
-      {name:"Epicurious",url:"https://www.epicurious.com/"}
+      {name:"Epicurious",url:"https://www.epicurious.com/"},
+      {name:"Chapu",url:"https://chapu.org/en/"},
+      {name:"Hejiu",url:"https://hejiu.org/en/"}
     ],
     "Local Life": [
       {name:"Yelp",url:"https://www.yelp.com/"},
@@ -957,7 +962,8 @@ window.sitesData = {
       {name:"TED",url:"https://www.ted.com/"},
       {name:"Brilliant",url:"https://brilliant.org/"},
       {name:"MIT OCW",url:"https://ocw.mit.edu/"},
-      {name:"Chegg",url:"https://www.chegg.com/"}
+      {name:"Chegg",url:"https://www.chegg.com/"},
+      {name:"Diuci",url:"https://diuci.com/"}
     ],
     "Online Courses": [
       {name:"Coursera",url:"https://www.coursera.org/"},
@@ -1098,6 +1104,10 @@ window.sitesData = {
       {name:"Flaticon",url:"https://www.flaticon.com/"},
       {name:"Magnific Icons",url:"https://www.magnific.com/icons"}
     ],
+    "Visual Learning": [
+      {name:"Frame & Grain",url:"https://chenhua.net/en/"},
+      {name:"TVCN",url:"https://tvcn.org/en/"}
+    ],
     "Photos": [
       {name:"Unsplash",url:"https://unsplash.com/"},
       {name:"Pexels",url:"https://www.pexels.com/"},
@@ -1209,7 +1219,8 @@ window.sitesData = {
       {name:"Brave",url:"https://brave.com/"},
       {name:"NordVPN",url:"https://nordvpn.com/"},
       {name:"Bitwarden",url:"https://bitwarden.com/"},
-      {name:"LastPass",url:"https://www.lastpass.com/"}
+      {name:"LastPass",url:"https://www.lastpass.com/"},
+      {name:"The Crypto Club",url:"https://poyi.net/en/"}
     ],
     "Money": [
       {name:"Credit Karma",url:"https://www.creditkarma.com/"},

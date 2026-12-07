@@ -61,7 +61,6 @@
 <nav class="nc-shell" aria-label="netcn 站点导航">
         <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">简洁导航</span></a>
         <div class="nc-sw">
-            <a href="/" data-nc-to="nav">导航</a>
             <a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a>
             <a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a>
             <a href="https://game.netcn.org/" data-nc-to="game">游戏厅</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a class="nc-sw-ext" href="https://chenhua.net/" data-nc-to="chenhua">出尘入画</a><a class="nc-sw-ext" href="https://xiqiqi.com/" data-nc-to="xiqi">稀奇奇</a><a class="nc-sw-ext" href="https://chidu.org/" data-nc-to="chidu">尺度</a>
@@ -253,7 +252,6 @@ function doSearch(){
   if(!q){G.querySelectorAll('.category-section').forEach(function(sec){sec.style.display='';});G.querySelectorAll('.category-section a').forEach(function(a){a.classList.remove('search-match','search-dim');});G.querySelectorAll('.cat-tag').forEach(function(t){t.classList.remove('search-dim');});return;}
   G.querySelectorAll('.category-section').forEach(function(sec){
     var tag=sec.querySelector('.cat-tag'),has=!1,catMatch=tag&&tag.textContent.toLowerCase().indexOf(q)!==-1;
-    if(tag&&(tag.textContent==='热门'||tag.textContent==='Hot')){sec.style.display='none';return;}
     sec.style.display='';
     sec.querySelectorAll('a').forEach(function(a){
       if(catMatch||a.textContent.toLowerCase().indexOf(q)!==-1){a.classList.add('search-match');a.classList.remove('search-dim');has=!0;}
@@ -265,6 +263,7 @@ function doSearch(){
 
 document.addEventListener('ncn:lang',function(e){cur=e.detail.lang;R();});
 S.addEventListener('input',doSearch);
+S.addEventListener('keydown',function(e){if(e.key==='Escape'){S.value='';doSearch();S.blur();e.preventDefault();}});
 R();
 })();
 </script>
