@@ -56,6 +56,66 @@ window.sitesData = {
       {name:"拼多多",url:"https://www.pinduoduo.com/"},
       {name:"天猫",url:"https://www.tmall.com/"}
     ],
+    "综合新闻": [
+      {name:"今日头条",url:"https://www.toutiao.com/"},
+      {name:"腾讯新闻",url:"https://news.qq.com/"},
+      {name:"网易新闻",url:"https://news.163.com/"},
+      {name:"新浪新闻",url:"https://news.sina.com.cn/"},
+      {name:"搜狐新闻",url:"https://news.sohu.com/"},
+      {name:"澎湃",url:"https://www.thepaper.cn/"},
+      {name:"观察者网",url:"https://www.guancha.cn/"},
+      {name:"ZAKER",url:"https://www.myzaker.com/"},
+      {name:"百家号",url:"https://baijiahao.baidu.com/"}
+    ],
+    "官媒": [
+      {name:"新华",url:"https://www.xinhuanet.com/"},
+      {name:"人民",url:"https://www.people.com.cn/"},
+      {name:"央视",url:"https://www.cctv.com/"},
+      {name:"中国日报",url:"https://www.chinadaily.com.cn/"},
+      {name:"中新网",url:"https://www.chinanews.com.cn/"}
+    ],
+    "时政军事": [
+      {name:"环球",url:"https://www.huanqiu.com/"},
+      {name:"参考消息",url:"https://www.cankaoxiaoxi.com/"},
+      {name:"新京报",url:"https://www.bjnews.com.cn/"},
+      {name:"南方周末",url:"https://www.infzm.com/"},
+      {name:"中华军事",url:"https://military.china.com/"},
+      {name:"环球军事",url:"https://mil.huanqiu.com/"},
+      {name:"新浪军事",url:"https://mil.news.sina.com.cn/"},
+      {name:"凤凰军事",url:"https://mil.ifeng.com/"}
+    ],
+    "财经": [
+      {name:"巫妖投资",url:"https://51invest.com/"},
+      {name:"财联社",url:"https://www.cls.cn/"},
+      {name:"华尔街见闻",url:"https://wallstreetcn.com/"},
+      {name:"第一财经",url:"https://www.yicai.com/"},
+      {name:"财新",url:"https://www.caixin.com/"},
+      {name:"界面",url:"https://www.jiemian.com/"},
+      {name:"每日经济新闻",url:"https://www.nbd.com.cn/"},
+      {name:"经济观察报",url:"https://www.eeo.com.cn/"},
+      {name:"投资界",url:"https://www.pedaily.cn/"},
+      {name:"21经济",url:"https://www.21jingji.com/"}
+    ],
+    "门户": [
+      {name:"腾讯",url:"https://www.qq.com/"},
+      {name:"新浪",url:"https://www.sina.com.cn/"},
+      {name:"网易",url:"https://www.163.com/"},
+      {name:"搜狐",url:"https://www.sohu.com/"}
+    ],
+    "地图导航": [
+      {name:"高德地图",url:"https://www.amap.com/"},
+      {name:"百度地图",url:"https://map.baidu.com/"},
+      {name:"腾讯地图",url:"https://map.qq.com/"}
+    ],
+    "交通出行": [
+      {name:"12306",url:"https://www.12306.cn/"},
+      {name:"公交",url:"https://www.8684.cn/"},
+      {name:"航旅纵横",url:"https://www.umetrip.com/"}
+    ],
+    "天气": [
+      {name:"天气",url:"https://www.weather.com.cn/"},
+      {name:"中央气象台",url:"https://www.nmc.cn/"}
+    ],
     "科技": [
       {name:"36氪",url:"https://www.36kr.com/"},
       {name:"虎嗅",url:"https://www.huxiu.com/"},
@@ -97,66 +157,6 @@ window.sitesData = {
       {name:"SegmentFault",url:"https://segmentfault.com/"},
       {name:"InfoQ",url:"https://www.infoq.cn/"},
       {name:"51CTO",url:"https://www.51cto.com/"}
-    ],
-    "地图导航": [
-      {name:"高德地图",url:"https://www.amap.com/"},
-      {name:"百度地图",url:"https://map.baidu.com/"},
-      {name:"腾讯地图",url:"https://map.qq.com/"}
-    ],
-    "交通出行": [
-      {name:"12306",url:"https://www.12306.cn/"},
-      {name:"公交",url:"https://www.8684.cn/"},
-      {name:"航旅纵横",url:"https://www.umetrip.com/"}
-    ],
-    "天气": [
-      {name:"天气",url:"https://www.weather.com.cn/"},
-      {name:"中央气象台",url:"https://www.nmc.cn/"}
-    ],
-    "综合新闻": [
-      {name:"今日头条",url:"https://www.toutiao.com/"},
-      {name:"腾讯新闻",url:"https://news.qq.com/"},
-      {name:"网易新闻",url:"https://news.163.com/"},
-      {name:"新浪新闻",url:"https://news.sina.com.cn/"},
-      {name:"搜狐新闻",url:"https://news.sohu.com/"},
-      {name:"澎湃",url:"https://www.thepaper.cn/"},
-      {name:"观察者网",url:"https://www.guancha.cn/"},
-      {name:"ZAKER",url:"https://www.myzaker.com/"},
-      {name:"百家号",url:"https://baijiahao.baidu.com/"}
-    ],
-    "官媒": [
-      {name:"新华",url:"https://www.xinhuanet.com/"},
-      {name:"人民",url:"https://www.people.com.cn/"},
-      {name:"央视",url:"https://www.cctv.com/"},
-      {name:"中国日报",url:"https://www.chinadaily.com.cn/"},
-      {name:"中新网",url:"https://www.chinanews.com.cn/"}
-    ],
-    "时政军事": [
-      {name:"环球",url:"https://www.huanqiu.com/"},
-      {name:"参考消息",url:"https://www.cankaoxiaoxi.com/"},
-      {name:"新京报",url:"https://www.bjnews.com.cn/"},
-      {name:"南方周末",url:"https://www.infzm.com/"},
-      {name:"中华军事",url:"https://military.china.com/"},
-      {name:"环球军事",url:"https://mil.huanqiu.com/"},
-      {name:"新浪军事",url:"https://mil.news.sina.com.cn/"},
-      {name:"凤凰军事",url:"https://mil.ifeng.com/"}
-    ],
-    "门户": [
-      {name:"腾讯",url:"https://www.qq.com/"},
-      {name:"新浪",url:"https://www.sina.com.cn/"},
-      {name:"网易",url:"https://www.163.com/"},
-      {name:"搜狐",url:"https://www.sohu.com/"}
-    ],
-    "财经": [
-      {name:"巫妖投资",url:"https://51invest.com/"},
-      {name:"财联社",url:"https://www.cls.cn/"},
-      {name:"华尔街见闻",url:"https://wallstreetcn.com/"},
-      {name:"第一财经",url:"https://www.yicai.com/"},
-      {name:"财新",url:"https://www.caixin.com/"},
-      {name:"界面",url:"https://www.jiemian.com/"},
-      {name:"每日经济新闻",url:"https://www.nbd.com.cn/"},
-      {name:"经济观察报",url:"https://www.eeo.com.cn/"},
-      {name:"投资界",url:"https://www.pedaily.cn/"},
-      {name:"21经济",url:"https://www.21jingji.com/"}
     ],
     "论坛": [
       {name:"知乎",url:"https://www.zhihu.com/"},
@@ -732,6 +732,59 @@ window.sitesData = {
       {name:"Crunchyroll",url:"https://www.crunchyroll.com/"},
       {name:"MyAnimeList",url:"https://myanimelist.net/"}
     ],
+    "World News": [
+      {name:"BBC",url:"https://www.bbc.com/"},
+      {name:"CNN",url:"https://www.cnn.com/"},
+      {name:"The Guardian",url:"https://www.theguardian.com/"},
+      {name:"Al Jazeera",url:"https://www.aljazeera.com/"},
+      {name:"Associated Press",url:"https://apnews.com/"},
+      {name:"CBC",url:"https://www.cbc.ca/"}
+    ],
+    "US News": [
+      {name:"NY Times",url:"https://www.nytimes.com/"},
+      {name:"Washington Post",url:"https://www.washingtonpost.com/"},
+      {name:"WSJ",url:"https://www.wsj.com/"},
+      {name:"Fox News",url:"https://www.foxnews.com/"},
+      {name:"NBC News",url:"https://www.nbcnews.com/"},
+      {name:"CBS News",url:"https://www.cbsnews.com/"},
+      {name:"ABC News",url:"https://abcnews.com/"},
+      {name:"NPR",url:"https://www.npr.org/"},
+      {name:"USA Today",url:"https://www.usatoday.com/"},
+      {name:"Politico",url:"https://www.politico.com/"}
+    ],
+    "UK News": [
+      {name:"Sky News",url:"https://news.sky.com/"},
+      {name:"Daily Mail",url:"https://www.dailymail.co.uk/"},
+      {name:"The Telegraph",url:"https://www.telegraph.co.uk/"},
+      {name:"The Times",url:"https://www.thetimes.com/"},
+      {name:"The Sun",url:"https://www.thesun.co.uk/"},
+      {name:"The Independent",url:"https://www.independent.co.uk/"}
+    ],
+    "Business News": [
+      {name:"51Invest",url:"https://51invest.com/en/"},
+      {name:"Bloomberg",url:"https://www.bloomberg.com/"},
+      {name:"Reuters",url:"https://www.reuters.com/"},
+      {name:"CNBC",url:"https://www.cnbc.com/"},
+      {name:"Financial Times",url:"https://www.ft.com/"},
+      {name:"The Economist",url:"https://www.economist.com/"},
+      {name:"Forbes",url:"https://www.forbes.com/"},
+      {name:"Business Insider",url:"https://www.businessinsider.com/"},
+      {name:"Fortune",url:"https://fortune.com/"}
+    ],
+    "Maps & Weather": [
+      {name:"Google Maps",url:"https://maps.google.com/"},
+      {name:"Waze",url:"https://www.waze.com/"},
+      {name:"Apple Maps",url:"https://maps.apple.com/"},
+      {name:"OpenStreetMap",url:"https://www.openstreetmap.org/"},
+      {name:"AccuWeather",url:"https://www.accuweather.com/"},
+      {name:"Weather.com",url:"https://weather.com/"},
+      {name:"NWS",url:"https://www.weather.gov/"}
+    ],
+    "Ride Hailing": [
+      {name:"Uber",url:"https://www.uber.com/"},
+      {name:"Lyft",url:"https://www.lyft.com/"},
+      {name:"Bolt",url:"https://bolt.eu/"}
+    ],
     "Tech News": [
       {name:"TechCrunch",url:"https://techcrunch.com/"},
       {name:"The Verge",url:"https://www.theverge.com/"},
@@ -785,45 +838,6 @@ window.sitesData = {
       {name:"MDN Web Docs",url:"https://developer.mozilla.org/"},
       {name:"W3Schools",url:"https://www.w3schools.com/"},
       {name:"Tailwind CSS",url:"https://tailwindcss.com/"}
-    ],
-    "World News": [
-      {name:"BBC",url:"https://www.bbc.com/"},
-      {name:"CNN",url:"https://www.cnn.com/"},
-      {name:"The Guardian",url:"https://www.theguardian.com/"},
-      {name:"Al Jazeera",url:"https://www.aljazeera.com/"},
-      {name:"Associated Press",url:"https://apnews.com/"},
-      {name:"CBC",url:"https://www.cbc.ca/"}
-    ],
-    "US News": [
-      {name:"NY Times",url:"https://www.nytimes.com/"},
-      {name:"Washington Post",url:"https://www.washingtonpost.com/"},
-      {name:"WSJ",url:"https://www.wsj.com/"},
-      {name:"Fox News",url:"https://www.foxnews.com/"},
-      {name:"NBC News",url:"https://www.nbcnews.com/"},
-      {name:"CBS News",url:"https://www.cbsnews.com/"},
-      {name:"ABC News",url:"https://abcnews.com/"},
-      {name:"NPR",url:"https://www.npr.org/"},
-      {name:"USA Today",url:"https://www.usatoday.com/"},
-      {name:"Politico",url:"https://www.politico.com/"}
-    ],
-    "UK News": [
-      {name:"Sky News",url:"https://news.sky.com/"},
-      {name:"Daily Mail",url:"https://www.dailymail.co.uk/"},
-      {name:"The Telegraph",url:"https://www.telegraph.co.uk/"},
-      {name:"The Times",url:"https://www.thetimes.com/"},
-      {name:"The Sun",url:"https://www.thesun.co.uk/"},
-      {name:"The Independent",url:"https://www.independent.co.uk/"}
-    ],
-    "Business News": [
-      {name:"51Invest",url:"https://51invest.com/en/"},
-      {name:"Bloomberg",url:"https://www.bloomberg.com/"},
-      {name:"Reuters",url:"https://www.reuters.com/"},
-      {name:"CNBC",url:"https://www.cnbc.com/"},
-      {name:"Financial Times",url:"https://www.ft.com/"},
-      {name:"The Economist",url:"https://www.economist.com/"},
-      {name:"Forbes",url:"https://www.forbes.com/"},
-      {name:"Business Insider",url:"https://www.businessinsider.com/"},
-      {name:"Fortune",url:"https://fortune.com/"}
     ],
     "Entertainment": [
       {name:"Billboard",url:"https://www.billboard.com/"},
@@ -1264,11 +1278,6 @@ window.sitesData = {
       {name:"Edmunds",url:"https://www.edmunds.com/"},
       {name:"Kelley Blue Book",url:"https://www.kbb.com/"}
     ],
-    "Ride Hailing": [
-      {name:"Uber",url:"https://www.uber.com/"},
-      {name:"Lyft",url:"https://www.lyft.com/"},
-      {name:"Bolt",url:"https://bolt.eu/"}
-    ],
     "Flights": [
       {name:"Skyscanner",url:"https://www.skyscanner.com/"},
       {name:"Google Flights",url:"https://www.google.com/travel/flights"},
@@ -1289,15 +1298,6 @@ window.sitesData = {
       {name:"United",url:"https://www.united.com/"},
       {name:"American Airlines",url:"https://www.aa.com/"},
       {name:"Southwest",url:"https://www.southwest.com/"}
-    ],
-    "Maps & Weather": [
-      {name:"Google Maps",url:"https://maps.google.com/"},
-      {name:"Waze",url:"https://www.waze.com/"},
-      {name:"Apple Maps",url:"https://maps.apple.com/"},
-      {name:"OpenStreetMap",url:"https://www.openstreetmap.org/"},
-      {name:"AccuWeather",url:"https://www.accuweather.com/"},
-      {name:"Weather.com",url:"https://weather.com/"},
-      {name:"NWS",url:"https://www.weather.gov/"}
     ],
     "Security": [
       {name:"The Crypto Club",url:"https://poyi.net/en/"},
