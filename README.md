@@ -17,11 +17,7 @@ order. There is no npm build.
 
 ## License
 
-- Content (directory data, text, images): CC BY 4.0.
-- Code (HTML/CSS/JS): MIT.
+- Content (directory data, text, images) and code (HTML/CSS/JS): CC BY 4.0.
 
 Reuse is allowed, including commercially, with credit to **netcn.org** and a
 link to <https://netcn.org/> and the CC BY 4.0 license. See `LICENSING.md`.
-
-Open-source entry point:
-<https://github.com/netcn/open-web-tools-templates>
