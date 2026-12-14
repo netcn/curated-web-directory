@@ -705,7 +705,7 @@ window.sitesData = {
       {name:"eBay",url:"https://www.ebay.com/"},
       {name:"Walmart",url:"https://www.walmart.com/"},
       {name:"Target",url:"https://www.target.com/"},
-      {name:"Costco",url:"https://www.costco.com/"},
+      {name:"Costco",url:"https://www.costco.com.cn/"},
       {name:"Best Buy",url:"https://www.bestbuy.com/"},
       {name:"Home Depot",url:"https://www.homedepot.com/"},
       {name:"Etsy",url:"https://www.etsy.com/"},
@@ -721,7 +721,7 @@ window.sitesData = {
       {name:"Disney+",url:"https://www.disneyplus.com/"},
       {name:"Amazon Prime",url:"https://www.primevideo.com/"},
       {name:"HBO Max",url:"https://www.hbomax.com/"},
-      {name:"Apple TV+",url:"https://tv.apple.com/"},
+      {name:"Apple TV+",url:"https://www.apple.com/apple-tv-plus/"},
       {name:"Hulu",url:"https://www.hulu.com/"},
       {name:"Peacock",url:"https://www.peacocktv.com/"},
       {name:"Paramount+",url:"https://www.paramountplus.com/"},
@@ -885,7 +885,7 @@ window.sitesData = {
       {name:"Chinese Architecture",url:"https://zgjz.org/"}
     ],
     "Games": [
-      {name:"Roblox",url:"https://www.roblox.com/"},
+      {name:"Roblox",url:"https://www.roblox.cn/"},
       {name:"Steam",url:"https://store.steampowered.com/"},
       {name:"Epic Games",url:"https://store.epicgames.com/"},
       {name:"Minecraft",url:"https://www.minecraft.net/"},
