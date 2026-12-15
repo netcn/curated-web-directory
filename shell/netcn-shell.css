@@ -31,12 +31,14 @@
 [data-nc="sky"]{--nc-ac:#d1432a;--nc-ac2:#ffb08a;--nc-soft:rgba(209,67,42,.10);--nc-glow:rgba(209,67,42,.26)}
 [data-nc="tools"]{--nc-ac:#0e7490;--nc-ac2:#67e8f9;--nc-soft:rgba(14,116,144,.10);--nc-glow:rgba(14,116,144,.28)}
 [data-nc="res"]{--nc-ac:#b45309;--nc-ac2:#fbbf24;--nc-soft:rgba(180,83,9,.10);--nc-glow:rgba(180,83,9,.28)}
+[data-nc="soft"]{--nc-ac:#7c3aed;--nc-ac2:#a78bfa;--nc-soft:rgba(124,58,237,.10);--nc-glow:rgba(124,58,237,.28)}
 [data-theme="dark"] [data-nc="nav"],.dark [data-nc="nav"],[data-nc-tone="dark"][data-nc="nav"]{--nc-ac:#60a5fa;--nc-soft:rgba(96,165,250,.14);--nc-glow:rgba(96,165,250,.30)}
 [data-theme="dark"] [data-nc="ask"],.dark [data-nc="ask"],[data-nc-tone="dark"][data-nc="ask"]{--nc-ac:#1fd6b6;--nc-soft:rgba(31,214,182,.14);--nc-glow:rgba(31,214,182,.30)}
 [data-theme="dark"] [data-nc="quiz"],.dark [data-nc="quiz"],[data-nc-tone="dark"][data-nc="quiz"]{--nc-ac:#fb923c;--nc-soft:rgba(251,146,60,.14);--nc-glow:rgba(251,146,60,.30)}
 [data-theme="dark"] [data-nc="sky"],.dark [data-nc="sky"],[data-nc-tone="dark"][data-nc="sky"]{--nc-ac:#ff7a55;--nc-soft:rgba(255,122,85,.14);--nc-glow:rgba(255,122,85,.28)}
 [data-theme="dark"] [data-nc="tools"],.dark [data-nc="tools"],[data-nc-tone="dark"][data-nc="tools"]{--nc-ac:#22d3ee;--nc-soft:rgba(34,211,238,.14);--nc-glow:rgba(34,211,238,.30)}
 [data-theme="dark"] [data-nc="res"],.dark [data-nc="res"],[data-nc-tone="dark"][data-nc="res"]{--nc-ac:#fbbf24;--nc-soft:rgba(251,191,36,.14);--nc-glow:rgba(251,191,36,.30)}
+[data-theme="dark"] [data-nc="soft"],.dark [data-nc="soft"],[data-nc-tone="dark"][data-nc="soft"]{--nc-ac:#a78bfa;--nc-soft:rgba(167,139,250,.14);--nc-glow:rgba(167,139,250,.30)}
 
 /* ---------- 顶栏 ---------- */
 /* 各站全局 box-sizing 不同（部分站有 reset、部分没有），壳层统一固定，
@@ -97,6 +99,17 @@
 .nc-search .search-icon{position:absolute;left:9px;top:50%;transform:translateY(-50%);
   font-size:14px;line-height:1;color:var(--nc-ink3);pointer-events:none}
 .nc-search.has-icon input{padding-left:26px}
+/* 联想搜索下拉（§6.1：输入 ≥2 字符展示候选，键盘上下选择） */
+.nc-search-suggest{position:absolute;top:calc(100% + 4px);left:0;right:0;z-index:60;
+  background:var(--nc-field);border:1px solid var(--nc-line);border-radius:10px;
+  box-shadow:0 8px 24px rgba(0,0,0,.12);overflow:hidden;display:none}
+.nc-search-suggest.open{display:block}
+.nc-search-suggest .nc-sg-item{display:flex;align-items:center;gap:8px;padding:9px 12px;
+  font-size:13px;color:var(--nc-ink);cursor:pointer;border-bottom:1px solid var(--nc-line)}
+.nc-search-suggest .nc-sg-item:last-child{border-bottom:0}
+.nc-search-suggest .nc-sg-item:hover,.nc-search-suggest .nc-sg-item.active{background:var(--nc-soft)}
+.nc-search-suggest .nc-sg-item b{font-weight:700}
+.nc-search-suggest .nc-sg-empty{padding:10px 12px;font-size:12.5px;color:var(--nc-ink3)}
 .nc-shell .search-box,.nc-inner .search-wrap{flex:1 1 150px;min-width:110px}
 
 /* 工具槽 */
@@ -108,6 +121,29 @@
 .nc-tools button:hover,.nc-tools a:hover{color:var(--nc-ac);border-color:var(--nc-ac);background:var(--nc-soft)}
 .nc-tools .theme-toggle,.nc-tools [id="theme"]{border-radius:999px;padding:0;width:var(--nc-h)}
 .nc-tools .nc-menu-btn{display:none;font-size:16px;line-height:1}
+
+/* 分类子导航：顶栏与主体之间的药丸行，对标 tools-subnav，七站共用一份。
+   左右边缘与顶栏品牌对齐（--ui-pad）；内层横滚，溢出用渐隐提示。 */
+.nc-subnav{border-bottom:1px solid var(--nc-line);background:var(--nc-card);
+  padding-left:var(--ui-pad,0);padding-right:var(--ui-pad,0)}
+.nc-subnav-inner{display:flex;gap:4px;overflow-x:auto;
+  max-width:calc(var(--ui-w,1200px) + var(--ui-gutter,14px) + var(--ui-gutter,14px));
+  margin-inline:auto;padding:7px var(--ui-gutter,14px);scrollbar-width:none}
+.nc-subnav-inner::-webkit-scrollbar{display:none}
+.nc-subnav a{flex:0 0 auto;padding:6px 10px;border:1px solid transparent;border-radius:999px;
+  color:var(--nc-ink2);font-size:12px;font-weight:650;text-decoration:none;white-space:nowrap;
+  transition:color .16s,background .16s}
+.nc-subnav a:hover{color:var(--nc-ac);background:var(--nc-soft)}
+.nc-subnav a.is-active,.nc-subnav a[aria-current="page"]{color:#fff;background:var(--nc-ac);border-color:var(--nc-ac)}
+[data-theme="dark"] .nc-subnav a.is-active,[data-theme="dark"] .nc-subnav a[aria-current="page"],
+.dark .nc-subnav a.is-active,.dark .nc-subnav a[aria-current="page"]{color:#07111f}
+/* 横滚边缘渐隐：JS 按滚动位置切换 can-right（右侧溢出提示） */
+.nc-subnav-inner.can-right{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
+@media (max-width:760px){
+  .nc-subnav-inner{padding:5px var(--ui-gutter,14px)}
+  .nc-subnav a{padding:5px 9px;font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){.nc-subnav a{transition:none}}
 
 /* 窄屏站群菜单：全屏遮罩 + 面板，不做下拉、不横向滑动 */
 .nc-sitemenu{position:fixed;inset:0;z-index:140;display:flex;align-items:flex-start;justify-content:center;
