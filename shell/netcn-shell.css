@@ -3,7 +3,7 @@
    槽位顺序固定：品牌 → 四站胶囊 → 搜索 → 工具（语言 / 儿童 / 主题，按各站实际能力出现）
    页面主体仍用各站自己的 CSS。 */
 
-.nc-shell,.nc-inner,.nc-foot{
+.nc-shell,.nc-inner,.nc-foot,.nc-subnav{
   --nc-ink:#141821; --nc-ink2:#5c6577; --nc-ink3:#98a1b0;
   --nc-line:#e3e6ea; --nc-card:#fff; --nc-field:#fff;
   --nc-soft:rgba(37,99,235,.09); --nc-glow:rgba(37,99,235,.30);
@@ -17,7 +17,8 @@
 /* 深色态：显式标 data-nc-tone="dark"，或跟随页面根元素的 data-theme="dark" / class="dark" */
 [data-nc-tone="dark"],
 [data-theme="dark"] .nc-shell,[data-theme="dark"] .nc-inner,[data-theme="dark"] .nc-foot,
-.dark .nc-shell,.dark .nc-inner,.dark .nc-foot{
+[data-theme="dark"] .nc-subnav,
+.dark .nc-shell,.dark .nc-inner,.dark .nc-foot,.dark .nc-subnav{
   --nc-ink:#e6eaf2; --nc-ink2:#9aa5b7; --nc-ink3:#6a7488;
   --nc-line:#2f3846; --nc-card:#171b22; --nc-field:rgba(255,255,255,.05);
 }
@@ -43,7 +44,7 @@
 /* ---------- 顶栏 ---------- */
 /* 各站全局 box-sizing 不同（部分站有 reset、部分没有），壳层统一固定，
    否则 1px 边框会让胶囊高度比其他站多 2px */
-.nc-shell,.nc-shell *,.nc-inner,.nc-inner *,.nc-foot,.nc-foot *{box-sizing:border-box}
+.nc-shell,.nc-shell *,.nc-inner,.nc-inner *,.nc-foot,.nc-foot *,.nc-subnav,.nc-subnav *{box-sizing:border-box}
 .nc-shell{display:flex;align-items:center;flex-wrap:wrap;gap:var(--nc-gap);
   position:sticky;top:0;z-index:100;padding:5px var(--ui-pad,0);
   background:var(--nc-card);border-bottom:1px solid var(--nc-line)}
@@ -122,7 +123,7 @@
 .nc-tools .theme-toggle,.nc-tools [id="theme"]{border-radius:999px;padding:0;width:var(--nc-h)}
 .nc-tools .nc-menu-btn{display:none;font-size:16px;line-height:1}
 
-/* 分类子导航：顶栏与主体之间的药丸行，对标 tools-subnav，七站共用一份。
+/* 分类子导航：顶栏与主体之间的药丸行，八站共用一份（2026-12-16 起全部站点统一）。
    左右边缘与顶栏品牌对齐（--ui-pad）；内层横滚，溢出用渐隐提示。 */
 .nc-subnav{border-bottom:1px solid var(--nc-line);background:var(--nc-card);
   padding-left:var(--ui-pad,0);padding-right:var(--ui-pad,0)}
@@ -130,17 +131,20 @@
   max-width:calc(var(--ui-w,1200px) + var(--ui-gutter,14px) + var(--ui-gutter,14px));
   margin-inline:auto;padding:7px var(--ui-gutter,14px);scrollbar-width:none}
 .nc-subnav-inner::-webkit-scrollbar{display:none}
-.nc-subnav a{flex:0 0 auto;padding:6px 10px;border:1px solid transparent;border-radius:999px;
+.nc-subnav a{position:relative;flex:0 0 auto;padding:6px 10px;border:1px solid transparent;border-radius:999px;
   color:var(--nc-ink2);font-size:12px;font-weight:650;text-decoration:none;white-space:nowrap;
   transition:color .16s,background .16s}
+/* 触控区上下各外扩 8px（不改变视觉高度与行高） */
+.nc-subnav a::after{content:'';position:absolute;left:0;right:0;top:-8px;bottom:-8px}
 .nc-subnav a:hover{color:var(--nc-ac);background:var(--nc-soft)}
+.nc-subnav a:focus-visible{outline:2px solid var(--nc-ac);outline-offset:2px}
 .nc-subnav a.is-active,.nc-subnav a[aria-current="page"]{color:#fff;background:var(--nc-ac);border-color:var(--nc-ac)}
 [data-theme="dark"] .nc-subnav a.is-active,[data-theme="dark"] .nc-subnav a[aria-current="page"],
 .dark .nc-subnav a.is-active,.dark .nc-subnav a[aria-current="page"]{color:#07111f}
 /* 横滚边缘渐隐：JS 按滚动位置切换 can-right（右侧溢出提示） */
 .nc-subnav-inner.can-right{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
 @media (max-width:760px){
-  .nc-subnav-inner{padding:5px var(--ui-gutter,14px)}
+  .nc-subnav-inner{padding:6px var(--ui-gutter,14px)}
   .nc-subnav a{padding:5px 9px;font-size:11px}
 }
 @media (prefers-reduced-motion:reduce){.nc-subnav a{transition:none}}
