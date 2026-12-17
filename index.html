@@ -20,9 +20,9 @@
     <meta name="twitter:description" content="收录精选中文和英文网站，分类清晰，一键直达。">
     <title>简洁导航 - 精选网址导航 | netcn.org</title>
     <link rel="stylesheet" href="style.css?v=20261119b1">
-    <link rel="stylesheet" href="shell/netcn-shell.css?v=20261217a4">
-<link rel="stylesheet" href="shell/netcn-ui.css?v=20261217a4">
-    <script src="shell/shell.js?v=20261217a4"></script>
+    <link rel="stylesheet" href="shell/netcn-shell.css?v=20261217a5">
+<link rel="stylesheet" href="shell/netcn-ui.css?v=20261217a5">
+    <script src="shell/shell.js?v=20261217a5"></script>
     <link rel="icon" href="favicon.ico" sizes="16x16 24x24 32x32 48x48">
     <link rel="icon" href="assets/icons/icon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -84,7 +84,7 @@
 </div>
 <footer class="nc-foot">
         <nav class="nc-foot-nav" aria-label="netcn 站点"><a href="/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
-        <span class="nc-foot-note" data-zh="CC BY 4.0 · netcn.org" data-en="CC BY 4.0 · netcn.org">CC BY 4.0 · netcn.org</span>
+        <span class="nc-foot-note" data-zh="内容 CC BY 4.0 · 代码 MIT · netcn.org" data-en="Content CC BY 4.0 · Code MIT · netcn.org">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
         <a class="nc-foot-legal" href="/disclaimer/" data-zh="免责声明" data-en="Disclaimer">免责声明</a>
         <span class="nc-foot-site" data-zh="978 站点" data-en="978 sites">978 站点</span>
     </footer>
@@ -266,7 +266,8 @@ R();
 <script>
 /* 顶部日期 / 天气（2026-11-16）
    日期：纯本地计算，0 请求。
-   天气：免密钥公开接口（IP 定位 + Open-Meteo），异步、带缓存、失败静默。 */
+   天气：免密钥公开接口（IP 定位 + Open-Meteo），仅在用户点击“显示本地天气”后请求，
+   异步、带缓存、失败恢复为可点击提示（不自动向第三方发送 IP）。 */
 (function(){
   var dateEl=document.getElementById('ncDailyDate');
   var wxEl=document.getElementById('ncDailyWx');
@@ -355,9 +356,25 @@ R();
     return s.charAt(0).toUpperCase()+s.slice(1);
   }
 
+  function renderPrompt(){
+    lastWx=null;busy=false;
+    var l=lang();
+    wxEl.dataset.state='prompt';
+    wxEl.textContent=l==='zh'?(tempOnly()?'天气':'显示天气'):(tempOnly()?'Weather':'Show weather');
+    wxEl.setAttribute('aria-label',l==='zh'?'显示本地天气（点击后请求 ipwho.is 与 Open-Meteo）':'Show local weather (requests ipwho.is and Open-Meteo after click)');
+    wxEl.title=wxEl.getAttribute('aria-label');
+    wxEl.hidden=false;
+  }
+  function renderLoading(){
+    wxEl.dataset.state='loading';
+    wxEl.textContent=lang()==='zh'?'加载中…':'Loading…';
+    wxEl.hidden=false;
+  }
+
   function renderWx(w){
     if(!w||typeof w.temp!=='number')return;
     lastWx=w;
+    wxEl.dataset.state='weather';
     var l=lang(),t=wxText(w.code,l);
     if(tempOnly()){
       wxEl.textContent=Math.round(w.temp)+'°';
@@ -395,13 +412,14 @@ R();
     var l=lang(),c=load('nc_wx_'+l);
     if(c&&typeof c.temp==='number'&&Date.now()-c.t<WX_TTL){renderWx(c);return;}
     busy=true;
+    renderLoading();
     geo(l,function(g){
-      if(!g){busy=false;return;}
+      if(!g){renderPrompt();return;}
       var u='https://api.open-meteo.com/v1/forecast?latitude='+g.lat+'&longitude='+g.lon+
             '&current=temperature_2m,weather_code&timezone=auto';
       fetchJSON(u,9000,function(d){
         busy=false;
-        if(!d||!d.current||typeof d.current.temperature_2m!=='number')return;
+        if(!d||!d.current||typeof d.current.temperature_2m!=='number'){renderPrompt();return;}
         var w={t:Date.now(),city:g.city,temp:d.current.temperature_2m,code:d.current.weather_code};
         save('nc_wx_'+l,w);
         if(lang()===l)renderWx(w);
@@ -413,15 +431,18 @@ R();
     renderDate();
     var l=lang(),c=load('nc_wx_'+l);
     if(c&&typeof c.temp==='number'&&Date.now()-c.t<WX_TTL){renderWx(c);}
-    else{wxEl.hidden=true;wxEl.textContent='';lastWx=null;busy=false;initWx();}
+    else{renderPrompt();}
   }
 
-  renderDate();
+  wxEl.addEventListener('click',function(e){
+    if(wxEl.dataset.state==='prompt'){e.preventDefault();initWx();}
+    else if(wxEl.dataset.state==='loading'){e.preventDefault();}
+  });
+
+  refresh();
   setInterval(renderDate,60000);
   var rz;
   window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){renderDate();if(lastWx)renderWx(lastWx);},120);});
-  if(document.readyState==='complete')setTimeout(initWx,0);
-  else window.addEventListener('load',function(){setTimeout(initWx,0);});
   document.addEventListener('ncn:lang',refresh);
 })();
 </script>

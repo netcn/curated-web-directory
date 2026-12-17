@@ -1,49 +1,22 @@
-# Licensing
+# netcn.org 导航主站 · 许可说明
 
-Copyright (c) 2026 **netcn.org**.
+## 许可分拆（2026-12-17 起）
 
-All original material in this repository is licensed under the **Creative
-Commons Attribution 4.0 International** license (CC BY 4.0), including:
+- **原创内容**（文字、数据、模板、题库、预览图、自绘插画、游戏美术等）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。可复制、修改、再分发和商业使用，但须署名 `netcn.org`、链接来源页面和 CC BY 4.0 许可，并说明是否修改。
+- **原创源代码**（HTML、CSS、JavaScript 与构建脚本）：[MIT License](https://opensource.org/license/mit)，全文见本目录 `LICENSES/MIT.txt`。
+- **第三方素材与开源组件**：不适用本站内容或代码许可，仍适用其各自原许可，详见下方“第三方组件”及站点内署名页/许可文件。
+- **名称与标识**：`netcn` 名称与标识不随任何许可授予，不得用于背书或暗示关联。
 
-- text, link collections, questions, templates and preview images;
-- HTML, CSS, JavaScript, build scripts and other source code.
+> 历史说明：2026-12-07 之前本站源代码曾按 MIT 发布；2026-12-07 至 2026-12-17 期间发布的副本曾将源代码与内容统一标注为 CC BY 4.0。已发布旧副本仍可按当时许可使用；CC 许可不可撤销，本说明仅适用于自 2026-12-17 起的新版本。
 
-License: <https://creativecommons.org/licenses/by/4.0/>
+## 本站适用范围
 
-You may use, share, adapt and commercially use the material, including
-selling copies and derivative works. You must:
+- 站内文字、分类与描述、原创图形等：CC BY 4.0。
+- 站点壳层与脚本：MIT。
+- 外链网站的名称、标识与内容归各自权利人所有，本站不授予任何第三方权利。
 
-1. Give appropriate credit to **netcn.org**, with a visible link to
-   <https://netcn.org/>.
-2. Link to the CC BY 4.0 license.
-3. Indicate whether you made changes.
-4. Keep the attribution notice in copies of the material.
-5. Not use the netcn name or logo to imply endorsement; trademark rights are
-   not granted by this license.
+## 文件索引
 
-Attribution example:
-
-> Based on material from netcn.org (https://netcn.org/), licensed under
-> CC BY 4.0. Changes were made.
-
-Attribution is required for code as well. A reasonable manner for source code
-is to keep the copyright and license notices in the source files and, when the
-derivative has an about or credits page, to list netcn.org there.
-
-## Third-party assets
-
-Third-party assets keep their own licenses. For example, `web-tools-calculators`
-vendors pdf-lib (MIT, Copyright (c) 2019 Andrew Dillon) and documents it in
-`THIRD_PARTY.md`. If a file contains its own license or copyright notice, that
-notice controls for that file.
-
-## Trademarks
-
-The netcn.org name, logo and site identity are trademarks of their owner. This
-license does not grant permission to use them to endorse a product or service,
-or to suggest that a derivative is an official netcn.org project.
-
-## History
-
-Before 2026-12-07, source code in this repository was released under the MIT
-License. Copies obtained under those terms remain governed by the MIT License.
+- `LICENSE` 或 `LICENSE.txt`：CC BY 4.0 许可全文（适用于原创内容）。
+- `LICENSES/MIT.txt`：MIT 许可全文（适用于原创源代码）。
+- 全站统一说明：<https://netcn.org/disclaimer/>。
