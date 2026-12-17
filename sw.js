@@ -1,7 +1,7 @@
 /* netcn 简洁导航 service worker —— 导航请求网络优先，离线回退 /offline.html；
    静态资源缓存优先（忽略版本查询串），同源 GET 运行时补缓存。
    缓存版本由 sync-shell.mjs 按 core/sites.json version 自动注入。 */
-const SW_VERSION = '20261217a1';
+const SW_VERSION = '20261217a2';
 const CACHE = 'netcn-home-' + SW_VERSION;
 const CORE = [
   '/',
