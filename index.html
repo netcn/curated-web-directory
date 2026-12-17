@@ -20,9 +20,9 @@
     <meta name="twitter:description" content="收录精选中文和英文网站，分类清晰，一键直达。">
     <title>简洁导航 - 精选网址导航 | netcn.org</title>
     <link rel="stylesheet" href="style.css?v=20261119b1">
-    <link rel="stylesheet" href="shell/netcn-shell.css?v=20261216c1">
-<link rel="stylesheet" href="shell/netcn-ui.css?v=20261216c1">
-    <script src="shell/shell.js?v=20261216c1"></script>
+    <link rel="stylesheet" href="shell/netcn-shell.css?v=20261217a1">
+<link rel="stylesheet" href="shell/netcn-ui.css?v=20261217a1">
+    <script src="shell/shell.js?v=20261217a1"></script>
     <link rel="icon" href="favicon.ico" sizes="16x16 24x24 32x32 48x48">
     <link rel="icon" href="assets/icons/icon-192.png" type="image/png" sizes="192x192">
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -114,6 +114,7 @@ function setLang(l){
 }
 
 var C=['#2563eb','#dc2626','#059669','#7c3aed','#d97706'];
+var FAV_MISSING={'jingnan.net':1,'zgjz.org':1,'costco.com.cn':1,'foxnews.com':1,'openstreetmap.org':1,'roblox.cn':1,'nature.com':1,'timeanddate.com':1,'flightradar24.com':1};
 function H(img,n,e){
   if(!img.parentNode)return;
   if(e){var s=document.createElement('span');s.style.cssText='width:15px;height:15px;font-size:15px;line-height:15px;text-align:center;display:inline-block;vertical-align:middle';s.textContent=e;img.parentNode.insertBefore(s,img);img.remove();return;}
@@ -126,7 +127,7 @@ function M(k,n,e){
   m.alt='';m.loading='lazy';
   m.addEventListener('load',function(){this.style.opacity='1';});
   m.addEventListener('error',function(){H(this,n,e);});
-  m.src='favicon/'+k+'.png';
+  if(!FAV_MISSING[k])m.src='favicon/'+k+'.png';
   return m;
 }
 
@@ -212,7 +213,9 @@ function R(){
       var a=document.createElement('a');
       a.href=u;a.target='_blank';a.rel='noopener';
       if(isCollapsed)a.style.display='none';
-      a.appendChild(M(k,n,em));
+      var ic=M(k,n,em);
+      a.appendChild(ic);
+      if(FAV_MISSING[k])H(ic,n,em);
       a.appendChild(document.createTextNode(n));
       sec.appendChild(a);
     });
