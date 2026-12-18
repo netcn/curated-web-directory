@@ -1,27 +1,32 @@
-# 简洁导航 (Jianjie Nav)
-> 精选网址导航首页，收录精选中文和英文网站，分类清晰，一键直达。
+# netcn.org · 简洁导航与七个子站
+
+> 精选网址导航与一组独立的中文/英文实用站点：科学问答、头脑体操、软件库、工具箱、素材库、火烧云与游戏厅。
 
 ## 网站信息
-- 域名: https://netcn.org
-- 语言: 中文 (zh-CN) / 英文 (en)
-- 类型: 网址导航站（主站为纯导航枢纽；功能内容在独立子站）
 
-## 主要内容
-- 首页: https://netcn.org/ - 81 个中文分类 + 85 个英文分类，978 条精选链接（939 个唯一站点）
-- 免责声明与使用条款: https://netcn.org/disclaimer/
+- 域名：https://netcn.org
+- 语言：中文 (zh-CN) / 英文 (en)
+- 类型：网址导航主站 + 7 个独立子站（八个站点共用同一套顶部/底部壳层与免责声明）
+- 更新时间：2026-12-18
 
-## 子站
-- 科学问答: https://ask.netcn.org/ - 双语科学问答百科，99 篇深度 Hub，覆盖 1,105 个高频问题
-- 头脑体操: https://quiz.netcn.org/ - 脑筋急转弯、猜字谜、猜谜语、智力测试，共 1,367 题
-- 游戏厅: https://game.netcn.org/ - 48 款经典街机 / 逻辑 / 棋牌小游戏，打开即玩
-- 火烧云: https://sky.netcn.org/ - 晚霞、朝霞、星空、月亮观测指南，覆盖 557 个城市与景区
-- 工具箱: https://tools.netcn.org/ - 172 个中英双语计算、换算、文本、图片与 PDF 工具
-- 素材库: https://res.netcn.org/ - 50 个中英双语 PDF / HTML 模板，免费下载（字体、图标陆续上线）
+## 八个站点
+
+- **简洁导航**：https://netcn.org/ — 81 个中文分类 + 85 个英文分类，978 条精选链接（939 个唯一站点），支持中英切换、即时搜索与分类折叠。
+- **科学问答**：https://ask.netcn.org/ — 双语科学问答百科，102 篇深度 Hub，覆盖 1,123 个高频问题，每篇按「直接回答 → 机制 → 证据 → 边界」组织，附来源与双语图注；另含 68 篇公式手册（https://ask.netcn.org/formulas/）。
+- **头脑体操**：https://quiz.netcn.org/ — 脑筋急转弯、猜字谜、猜谜语、智力测试等 1,367 道精选题目，分类与主题双维度浏览，点击显示答案。
+- **软件库**：https://soft.netcn.org/ — 227 个软件条目，对照热门软件推荐免费/开源替代；支持分类、平台、收费模式三级筛选，另有 10 篇选型指南、14 篇软件对比与 8 篇专题清单。
+- **工具箱**：https://tools.netcn.org/ — 172 个中英双语工具，覆盖算钱、算时间、算身体、算尺寸/单位、尺码、文字、图片/PDF、生活/家居、学习/办公、趣味/随机 10 个场景；计算在浏览器本地完成，文件不上传。
+- **素材库**：https://res.netcn.org/ — 50 个中英双语模板（PDF + 可编辑 HTML，5 个分类，免费免登录）；50 款可商用字体（许可逐项核实）；6 个开源图标库共 9,482 个 SVG/PNG 图标。
+- **火烧云**：https://sky.netcn.org/ — 557 个城市与景区的晚霞、朝霞、星空、月亮观测指南，汇总 ECMWF、中国气象局、ICON、GFS、JMA、UKMO 六个模式；含天象日历、极光观测、光污染地图、摄影参数、观星指南、月相与黄金时刻工具。
+- **游戏厅**：https://game.netcn.org/ — 44 款经典小游戏（街机、逻辑、空间、动作、棋类对弈、策略对战、球类竞技），打开即玩，无登录、无内购，纪录仅存本地。
 
 ## 许可
-所有原创内容与源代码均采用 CC BY 4.0：可免费商用、可修改、可再分发，但必须署名 netcn.org、链接 https://netcn.org/ 与 https://creativecommons.org/licenses/by/4.0/，并说明是否修改。
 
-## 分类体系
-中文分类: 搜索、AI助手、AI工具、视频、社交、电商、综合新闻、官媒、时政军事、财经、门户、地图导航、交通出行、天气、科技、编程、极客、数码、社区、论坛、阅读、人文阅读、百科、学术、人文探索、游戏、游戏媒体、直播、音乐、影视票务、影音、播客、体育健身、户外、旅游预订、住宿民宿、旅行文化、租车、汽车品牌、汽车媒体、航空公司、房产、生活服务、装修家居、快递、物流、招聘、美食、健康资讯、医疗问诊、二手、特色电商、折扣导购、海淘、设计、摄影、影像学习、手机、系统工具、实用工具、开发工具、云服务、网盘、在线文档、办公协作、笔记、翻译、邮箱、金融、证券、投资、银行、保险、教育考试、K12、公开课、网课机构、考证、政务、企业查询、通信
+- 原创内容（文字、示意图、模板等）：CC BY 4.0 — 可免费用于个人与商业用途、可修改、可再分发，但须署名 netcn.org、链接 https://netcn.org/ 与 https://creativecommons.org/licenses/by/4.0/，并说明是否修改。
+- 站点源代码：MIT License。
+- 第三方资产（开源软件、字体、图标、外部照片、地图与气象数据等）：归各自权利人所有，遵循各自许可，详见 https://netcn.org/disclaimer/ 与各站许可页（如 https://res.netcn.org/fonts/ 与 https://res.netcn.org/license/）。
 
-英文分类: Search, AI Chat, AI Models, AI Image, Video, Social, Chat & Meetings, Shop, Regional Shopping, Streaming, Anime, World News, US News, UK News, Business News, Maps & Weather, Ride Hailing, Tech News, Geek, Code Hosting, DevOps, Packages, Dev Tools, Dev Resources, Entertainment, Music, Forums & Publishing, Humanities Reading, Humanities, Games, Game Media, Movie, Sports, Markets & Data, Banks, Invest, Pay, Crypto, Health, Health Authorities, Wellness, Outdoors, Travel Booking, Stays, Experiences, Cultural Travel, Food Delivery, Food & Drink, Local Life, Real Estate, Crowdfunding, Fashion, Luxury & Beauty, Jobs, Languages & Learning, Online Courses, Wiki, Research, PM Docs, PM Projects, PM Collaboration, Storage & Office, Email, Cloud, Edge & Hosting, Utility Tools, Design Tools, Design Community, Visual Learning, Photos, Hardware Brands, Enterprise IT, Hardware Reviews, Site Builders, Global Marketplaces, Regional Marketplaces, Home & Department, Resale, Car Brands, Car Shopping, Flights, Trains & Buses, Airlines, Security, Money
+## 使用条款与免责声明
+
+- 免责声明：https://netcn.org/disclaimer/
+- 数据与内容仅供参考；天气、观星、交通、汇率等实时信息以官方来源为准；外部链接指向第三方站点，内容与隐私政策由第三方负责。
