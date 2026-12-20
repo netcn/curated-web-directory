@@ -10,6 +10,12 @@
     <loc>https://netcn.org/disclaimer/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-20</lastmod>
+  </url>
+  <url>
+    <loc>https://netcn.org/en/disclaimer/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>
