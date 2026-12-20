@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en" data-nc-lang="en" data-page-lang="en" data-alt-href="/">
+<head>
+    <meta charset="UTF-8"><script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="description" content="Simple Nav — a clean, fast directory of useful Chinese and English websites. Search, video, social, shopping, AI, news, tech and everyday sites, one click away.">
+    <meta name="keywords" content="web directory, site directory, start page, useful websites, netcn, homepage">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://netcn.org/en/">
+    <meta property="og:title" content="Simple Nav - Curated Web Directory | netcn.org">
+    <meta property="og:description" content="Simple Nav — a clean, fast directory of useful Chinese and English websites. Search, video, social, shopping, AI, news, tech and everyday sites, one click away.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://netcn.org/en/">
+    <meta property="og:site_name" content="Simple Nav">
+    <meta property="og:image" content="https://netcn.org/assets/icons/og-share.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://netcn.org/assets/icons/og-share.png">
+    <meta name="twitter:title" content="Simple Nav - Curated Web Directory | netcn.org">
+    <meta name="twitter:description" content="Simple Nav — a clean, fast directory of useful Chinese and English websites. Search, video, social, shopping, AI, news, tech and everyday sites, one click away.">
+    <title data-zh="简洁导航 - 精选网址导航 | netcn.org" data-en="Simple Nav - Curated Web Directory | netcn.org">Simple Nav - Curated Web Directory | netcn.org</title>
+    <link rel="stylesheet" href="/style.css?v=20261220a1">
+    <link rel="stylesheet" href="/shell/netcn-shell.css?v=20261220a1">
+<link rel="stylesheet" href="/shell/netcn-ui.css?v=20261220a1">
+    <script src="/shell/shell.js?v=20261220a1"></script>
+    <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48">
+    <link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="llms-txt" content="https://netcn.org/llms.txt">
+    <meta name="msvalidate.01" content="E1E1F6FA255BD695C81B5C32FB2DC80E" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Simple Nav","alternateName":"Jianjie Nav","url":"https://netcn.org/en/","description":"Simple Nav — a clean, fast directory of useful Chinese and English websites. Search, video, social, shopping, AI, news, tech and everyday sites, one click away.","inLanguage":"en","potentialAction":{"@type":"SearchAction","target":"https://netcn.org/en/?q={search_term_string}","query-input":"required name=search_term_string","inLanguage":"en"}}</script>
+    <style>
+    .categories-grid{display:flex;flex-wrap:wrap;column-gap:7px;row-gap:4px;padding:0}
+    .category-section{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px;padding:4px 5px;border-radius:6px}
+    .cat-tag{display:inline-flex;align-items:center;gap:2px;padding:2px 5px;border-radius:3px;font-size:16px;color:#0d9488;cursor:pointer;user-select:none;white-space:nowrap;flex-shrink:0;font-weight:600;line-height:1.5}
+    .category-section a{cursor:grab;display:inline-flex;align-items:center;gap:2px;padding:2px 5px;border-radius:3px;font-size:16px;color:var(--color-text-primary);text-decoration:none;transition:all .12s;white-space:nowrap;line-height:1.5;border:0;background:transparent}
+    .category-section a:hover{color:var(--color-accent);background:var(--color-accent-bg)}
+    .category-section a:active{cursor:grabbing}
+    .category-section a.dragging{opacity:.4}
+    .category-section a.search-dim{opacity:.2;pointer-events:none}
+    .cat-tag.search-dim{opacity:.2;pointer-events:none}
+    .category-section a.search-match{background:var(--color-accent);color:#fff;border-color:var(--color-accent);box-shadow:0 0 12px var(--color-accent-bg);transform:scale(1.05);position:relative;z-index:1}
+    </style>
+<link rel="alternate" hreflang="zh-CN" href="https://netcn.org/"><link rel="alternate" hreflang="en" href="https://netcn.org/en/"><link rel="alternate" hreflang="x-default" href="https://netcn.org/"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="zh_CN"></head>
+<body>
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">Skip to content</a>
+<nav class="nc-shell" aria-label="netcn site navigation">
+        <a class="nc-brand" href="/en/" aria-label="Home"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">Simple Nav</span></a>
+        <div class="nc-sw" aria-label="netcn sites"><a href="/en/" data-nc-to="nav" aria-current="page" data-zh="导航" data-en="Nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask" data-zh="科学问答" data-en="Science Q&amp;A">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz" data-zh="头脑体操" data-en="Brain Teasers">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft" data-zh="软件库" data-en="Software">Software</a><a href="https://tools.netcn.org/" data-nc-to="tools" data-zh="工具箱" data-en="Tools">Tools</a><a href="https://res.netcn.org/" data-nc-to="res" data-zh="素材库" data-en="Resources">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky" data-zh="火烧云" data-en="Sky Watch">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game" data-zh="玩游戏" data-en="Games">Games</a></div>
+        <div class="nc-daily" id="ncDaily">
+            <span class="nc-daily-date" id="ncDailyDate"></span>
+            <a class="nc-daily-wx" id="ncDailyWx" href="https://sky.netcn.org/" aria-label="Show local weather" hidden></a>
+        </div>
+        <div class="nc-search has-icon">
+            <span class="search-icon">⌕</span>
+            <input type="text" id="searchInput" data-zh="搜索站点..." data-en="Search sites..." placeholder="Search sites..." aria-label="Search sites..." autocomplete="off">
+        </div>
+        <div class="nc-tools">
+            <button class="nc-tool" id="ncTheme" type="button" aria-label="Toggle theme">☾</button>
+            <button class="nc-tool" id="ncLang" type="button" aria-label="Switch language">EN</button>
+        </div>
+    </nav>
+<div class="container" id="main">
+    <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;" data-zh="简洁导航 - 精选网址导航" data-en="Simple Nav - Curated Web Directory">Simple Nav - Curated Web Directory</h1>
+    
+
+    <div id="categoriesGrid"><div class="loading" id="loadingMsg" data-zh="加载中..." data-en="Loading...">Loading...</div></div>
+</div>
+<footer class="nc-foot"><nav class="nc-foot-nav" aria-label="netcn sites"><a href="/en/" data-nc-to="nav" aria-current="page" data-zh="导航" data-en="Nav">Nav</a><a href="https://ask.netcn.org/" data-nc-to="ask" data-zh="科学问答" data-en="Science Q&amp;A">Science Q&amp;A</a><a href="https://quiz.netcn.org/" data-nc-to="quiz" data-zh="头脑体操" data-en="Brain Teasers">Brain Teasers</a><a href="https://soft.netcn.org/" data-nc-to="soft" data-zh="软件库" data-en="Software">Software</a><a href="https://tools.netcn.org/" data-nc-to="tools" data-zh="工具箱" data-en="Tools">Tools</a><a href="https://res.netcn.org/" data-nc-to="res" data-zh="素材库" data-en="Resources">Resources</a><a href="https://sky.netcn.org/" data-nc-to="sky" data-zh="火烧云" data-en="Sky Watch">Sky Watch</a><a href="https://game.netcn.org/" data-nc-to="game" data-zh="玩游戏" data-en="Games">Games</a></nav><span class="nc-foot-note" data-zh="内容 CC BY 4.0 · 代码 MIT · netcn.org" data-en="Content CC BY 4.0 · Code MIT · netcn.org">Content CC BY 4.0 · Code MIT · netcn.org</span><a class="nc-foot-legal" href="https://netcn.org/en/disclaimer/" data-zh="免责声明" data-en="Disclaimer">Disclaimer</a><span class="nc-foot-site" data-zh="900+ 站点" data-en="900+ sites">900+ sites</span></footer>
+
+<script src="/sites.js"></script>
+<script>
+(function(){
+var h=document.documentElement,G=document.getElementById('categoriesGrid'),
+S=document.getElementById('searchInput');
+
+/* 明暗切换由 shell/shell.js 统一驱动，这里只负责内容重渲染 */
+
+var pageLock=h.getAttribute('data-page-lang');
+var lang=(pageLock==='en'||pageLock==='zh')?pageLock:(localStorage.getItem('lang')||((navigator.language||'').toLowerCase().startsWith('zh')?'zh':'en'));
+var cur=lang;
+
+function setLang(l){
+  document.querySelectorAll('[data-zh]').forEach(function(el){
+    var v=el.getAttribute('data-'+l);if(!v)return;
+    /* 输入框必须用 placeholder；历史上对 <input> 写 innerHTML，
+       导致切 EN 后搜索框永远显示中文。 */
+    if(el.tagName==='INPUT'){el.setAttribute('placeholder',v);return;}
+    if(el.tagName==='TITLE'){document.title=v;return;}
+    if(el.tagName==='META'){el.setAttribute('content',v);return;}
+    /* 页脚文案由 shell/shell.js 的统一字典渲染，这里不再用拼音覆盖 */
+    if(el.classList.contains('nc-foot-note')||el.classList.contains('nc-foot-site'))return;
+    el.innerHTML=v;
+  });
+  h.setAttribute('lang',l==='zh'?'zh-CN':'en');
+}
+
+var C=['#2563eb','#dc2626','#059669','#7c3aed','#d97706'];
+var FAV_MISSING={'jingnan.net':1,'zgjz.org':1,'costco.com.cn':1,'foxnews.com':1,'openstreetmap.org':1,'roblox.cn':1,'nature.com':1,'timeanddate.com':1,'flightradar24.com':1};
+function H(img,n,e){
+  if(!img.parentNode)return;
+  if(e){var s=document.createElement('span');s.style.cssText='width:15px;height:15px;font-size:15px;line-height:15px;text-align:center;display:inline-block;vertical-align:middle';s.textContent=e;img.parentNode.insertBefore(s,img);img.remove();return;}
+  var c=C[Math.abs(n.charCodeAt(0)||0)%5],i=n.charAt(0).toUpperCase();
+  img.src='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15"><rect width="15" height="15" rx="3" fill="'+c+'" opacity="0.15"/><text x="7.5" y="10.5" text-anchor="middle" font-size="10" font-weight="700" fill="'+c+'" font-family="Arial,sans-serif">'+i+'</text></svg>').replace(/%20/g,' ').replace(/'/g,'%27');
+}
+function M(k,n,e){
+  var m=document.createElement('img');
+  m.style.cssText='width:15px;height:15px;border-radius:2px;object-fit:contain;opacity:0;vertical-align:middle';
+  m.alt='';m.loading='lazy';
+  m.addEventListener('load',function(){this.style.opacity='1';});
+  m.addEventListener('error',function(){H(this,n,e);});
+  if(!FAV_MISSING[k])m.src='/favicon/'+k+'.png';
+  return m;
+}
+
+// Drag & Drop
+var dragEl=null;
+function initDrag(sec){
+  sec.addEventListener('dragstart',function(e){
+    var a=e.target.closest('a');if(!a)return;
+    dragEl=a;
+    a.classList.add('dragging');
+    e.dataTransfer.effectAllowed='move';
+    e.dataTransfer.setData('text/plain',a.href);
+  });
+  sec.addEventListener('dragend',function(e){
+    var a=e.target.closest('a');if(a)a.classList.remove('dragging');
+    if(dragEl)dragEl.classList.remove('dragging');
+    dragEl=null;
+  });
+}
+
+function favKey(url){
+  var h=url.replace('https://','').replace('http://','').split('/')[0].replace(/^www\./,'').replace(/^m\./,'');
+  var p=h.split('.');
+  if(p.length<=2)return h;
+  var l2=p.slice(-2).join('.'),l3=p.slice(-3).join('.');
+  var s={'com.cn':1,'net.cn':1,'org.cn':1,'gov.cn':1,'edu.cn':1,'co.jp':1,'co.uk':1,'com.au':1,'com.br':1};
+  return s[l2]?l3:l2;
+}
+
+function R(){
+  var d=window.sitesData?window.sitesData[cur]:null;
+  if(!d||typeof d!=='object'){
+    G.innerHTML='<div style="text-align:center;padding:40px;color:var(--color-text-tertiary)">'+(cur==='zh'?'数据加载失败，请刷新页面':'Data load failed, please refresh')+'</div>';
+    return;
+  }
+  var e=document.getElementById('loadingMsg');if(e)e.style.display='none';
+  G.innerHTML='';setLang(cur);
+  
+  var gridContainer=document.createElement('div');gridContainer.className='categories-grid';
+  var catEntries=Object.entries(d);
+  var catIdx=0;
+  catEntries.forEach(function(entry){
+    var catName=entry[0],items=entry[1];
+    if(!items||!items.length)return;
+    
+    var sec=document.createElement('div');sec.className='category-section';
+    (function(c){var r=parseInt(c.slice(1,3),16),g=parseInt(c.slice(3,5),16),b=parseInt(c.slice(5,7),16);sec.style.background='rgba('+r+','+g+','+b+',0.04)';})(C[catIdx%5]);
+    var tag=document.createElement('span');tag.className='cat-tag';
+    tag.textContent=catName;
+    sec.appendChild(tag);
+    
+    // Toggle collapse via tag click
+    var collapseKey='nav20261207_collapse_'+cur+'_'+catIdx;
+    var isCollapsed=localStorage.getItem(collapseKey)==='1';
+    tag.style.cursor='pointer';
+    tag.addEventListener('click',function(){
+      var anchors=sec.querySelectorAll('a');
+      var hidden=anchors.length>0&&anchors[0].style.display==='none';
+      anchors.forEach(function(a){a.style.display=hidden?'':'none';});
+      localStorage.setItem(collapseKey,hidden?'0':'1');
+    });
+    
+    // Apply saved order
+    var orderKey='nav20261207_order_'+cur+'_'+catIdx;
+    var savedOrder=localStorage.getItem(orderKey);
+    var orderedItems;
+    if(savedOrder){
+      try{
+        var urlOrder=JSON.parse(savedOrder);
+        var itemByUrl={};
+        items.forEach(function(it){itemByUrl[it.url]=it;});
+        orderedItems=[];
+        urlOrder.forEach(function(url){
+          if(itemByUrl[url]){orderedItems.push(itemByUrl[url]);delete itemByUrl[url];}
+        });
+        Object.keys(itemByUrl).forEach(function(url){orderedItems.push(itemByUrl[url]);});
+      }catch(e){orderedItems=items;}
+    }else{orderedItems=items;}
+    
+    orderedItems.forEach(function(item){
+      var n=item.name,u=item.url,em=item.emoji;
+      var k=favKey(u);
+      var a=document.createElement('a');
+      a.href=u;a.target='_blank';a.rel='noopener';
+      if(isCollapsed)a.style.display='none';
+      var ic=M(k,n,em);
+      a.appendChild(ic);
+      if(FAV_MISSING[k])H(ic,n,em);
+      a.appendChild(document.createTextNode(n));
+      sec.appendChild(a);
+    });
+    
+    gridContainer.appendChild(sec);
+    initDrag(sec);
+    catIdx++;
+  });
+  
+  G.appendChild(gridContainer);
+  gridContainer.addEventListener('dragover',function(e){e.preventDefault();e.dataTransfer.dropEffect='move';});
+  gridContainer.addEventListener('drop',function(e){
+    e.preventDefault();
+    if(!dragEl)return;
+    var target=e.target.closest('a');
+    if(!target||target===dragEl)return;
+    if(target.parentNode!==dragEl.parentNode)return;
+    var sec=dragEl.parentNode;
+    sec.insertBefore(dragEl,target.nextSibling);
+    var urls=[];
+    sec.querySelectorAll('a').forEach(function(a){urls.push(a.href);});
+    var catIdx=Array.from(G.querySelectorAll('.category-section')).indexOf(sec);
+    localStorage.setItem('nav20261207_order_'+cur+'_'+catIdx,JSON.stringify(urls));
+  });
+  doSearch();
+}
+
+function doSearch(){
+  var q=S.value.trim().toLowerCase();
+  if(!q){G.querySelectorAll('.category-section').forEach(function(sec){sec.style.display='';});G.querySelectorAll('.category-section a').forEach(function(a){a.classList.remove('search-match','search-dim');});G.querySelectorAll('.cat-tag').forEach(function(t){t.classList.remove('search-dim');});return;}
+  G.querySelectorAll('.category-section').forEach(function(sec){
+    var tag=sec.querySelector('.cat-tag'),has=!1,catMatch=tag&&tag.textContent.toLowerCase().indexOf(q)!==-1;
+    sec.style.display='';
+    sec.querySelectorAll('a').forEach(function(a){
+      if(catMatch||a.textContent.toLowerCase().indexOf(q)!==-1){a.classList.add('search-match');a.classList.remove('search-dim');has=!0;}
+      else{a.classList.add('search-dim');a.classList.remove('search-match');}
+    });
+    tag.classList.toggle('search-dim',!has);
+  });
+}
+
+document.addEventListener('ncn:lang',function(e){cur=e.detail.lang;R();});
+S.addEventListener('input',doSearch);
+S.addEventListener('keydown',function(e){if(e.key==='Escape'){S.value='';doSearch();S.blur();e.preventDefault();}});
+R();
+})();
+</script>
+<script>
+/* 顶部日期 / 天气（2026-11-16）
+   日期：纯本地计算，0 请求。
+   天气：免密钥公开接口（IP 定位 + Open-Meteo），仅在用户点击“显示本地天气”后请求，
+   异步、带缓存、失败恢复为可点击提示（不自动向第三方发送 IP）。 */
+(function(){
+  var dateEl=document.getElementById('ncDailyDate');
+  var wxEl=document.getElementById('ncDailyWx');
+  if(!dateEl||!wxEl)return;
+
+  var GEO_TTL=86400000;   /* 定位缓存 24h */
+  var WX_TTL=1800000;     /* 天气缓存 30min */
+  var MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  var WD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  var WMO={
+    0:['晴','Clear'],1:['晴间多云','Mostly clear'],2:['多云','Partly cloudy'],3:['阴','Overcast'],
+    45:['雾','Fog'],48:['雾凇','Rime fog'],
+    51:['毛毛雨','Light drizzle'],53:['毛毛雨','Drizzle'],55:['毛毛雨','Dense drizzle'],
+    56:['冻毛毛雨','Freezing drizzle'],57:['冻毛毛雨','Freezing drizzle'],
+    61:['小雨','Light rain'],63:['中雨','Rain'],65:['大雨','Heavy rain'],
+    66:['冻雨','Freezing rain'],67:['冻雨','Freezing rain'],
+    71:['小雪','Light snow'],73:['中雪','Snow'],75:['大雪','Heavy snow'],77:['雪粒','Snow grains'],
+    80:['阵雨','Rain showers'],81:['阵雨','Rain showers'],82:['强阵雨','Violent showers'],
+    85:['阵雪','Snow showers'],86:['阵雪','Snow showers'],
+    95:['雷阵雨','Thunderstorm'],96:['雷暴冰雹','Thunderstorm hail'],99:['雷暴冰雹','Thunderstorm hail']
+  };
+  var busy=false,lastWx=null;
+  function narrow(){
+    if(!window.matchMedia)return false;
+    if(lang()==='en')return matchMedia('(max-width:1100px)').matches;
+    return matchMedia('(max-width:540px)').matches;
+  }
+  /* 极窄时只留温度：中文 ≤360，英文 769–860（导航胶囊最挤的一档） */
+  function tempOnly(){
+    if(!window.matchMedia)return false;
+    if(matchMedia('(max-width:360px)').matches)return true;
+    return lang()==='en'&&matchMedia('(max-width:860px)').matches&&!matchMedia('(max-width:768px)').matches;
+  }
+  var CN_CITY={Shanghai:'上海',Beijing:'北京',Guangzhou:'广州',Shenzhen:'深圳',Hangzhou:'杭州',
+    Nanjing:'南京',Suzhou:'苏州',Chengdu:'成都',Chongqing:'重庆',Wuhan:'武汉',"Xi'an":'西安',
+    Tianjin:'天津',Qingdao:'青岛',Dalian:'大连',Shenyang:'沈阳',Harbin:'哈尔滨',Changchun:'长春',
+    Jinan:'济南',Zhengzhou:'郑州',Changsha:'长沙',Nanchang:'南昌',Fuzhou:'福州',Xiamen:'厦门',
+    Kunming:'昆明',Guiyang:'贵阳',Nanning:'南宁',Haikou:'海口',Sanya:'三亚',Lanzhou:'兰州',
+    Xining:'西宁',Yinchuan:'银川',Urumqi:'乌鲁木齐',Lhasa:'拉萨',Hohhot:'呼和浩特',
+    Shijiazhuang:'石家庄',Taiyuan:'太原',Hefei:'合肥',Ningbo:'宁波',Wuxi:'无锡',Wenzhou:'温州',
+    Dongguan:'东莞',Foshan:'佛山',Zhuhai:'珠海',Macau:'澳门','Hong Kong':'香港',Taipei:'台北',
+    'Mong Kok':'旺角',Kowloon:'九龙','Tsim Sha Tsui':'尖沙咀',Central:'中环','Causeway Bay':'铜锣湾',
+    'Sha Tin':'沙田','Tsuen Wan':'荃湾','Yuen Long':'元朗','Kwun Tong':'观塘','Wan Chai':'湾仔',
+    'Tai Po':'大埔','Aberdeen':'香港仔',Taipa:'氹仔'};
+
+  function lang(){
+    var pl=document.documentElement.getAttribute('data-page-lang');
+    if(pl==='en'||pl==='zh')return pl;
+    try{var l=localStorage.getItem('lang');if(l==='zh'||l==='en')return l;}catch(e){}
+    return (document.documentElement.getAttribute('lang')||'').toLowerCase().indexOf('zh')===0?'zh':'en';
+  }
+  function load(k){try{return JSON.parse(localStorage.getItem(k)||'null');}catch(e){return null;}}
+  function save(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+
+  function fetchJSON(u,ms,cb){
+    var done=false,ctrl=null,tm;
+    try{if(window.AbortController)ctrl=new AbortController();}catch(e){}
+    tm=setTimeout(function(){done=true;if(ctrl){try{ctrl.abort();}catch(e){}}},ms);
+    if(!window.fetch){done=true;clearTimeout(tm);cb(null);return;}
+    fetch(u,{signal:ctrl?ctrl.signal:undefined,credentials:'omit',cache:'no-store'})
+      .then(function(r){return r&&r.ok?r.json():null;})
+      .then(function(d){if(done)return;done=true;clearTimeout(tm);cb(d);})
+      .catch(function(){if(done)return;done=true;clearTimeout(tm);cb(null);});
+  }
+
+  function renderDate(){
+    var n=new Date(),l=lang(),wk='周'+'日一二三四五六'.charAt(n.getDay());
+    if(l==='zh'){
+      dateEl.textContent=narrow()?((n.getMonth()+1)+'/'+n.getDate()+' '+wk):
+        ((n.getMonth()+1)+'月'+n.getDate()+'日 '+wk);
+    }else{
+      dateEl.textContent=narrow()?((n.getMonth()+1)+'/'+n.getDate()+' '+WD[n.getDay()]):
+        (MN[n.getMonth()]+' '+n.getDate()+', '+WD[n.getDay()]);
+    }
+  }
+
+  function wxText(code,l){
+    var m=WMO[code];
+    return m?(l==='zh'?m[0]:m[1]):'';
+  }
+  /* 顶栏窄屏用的短天气：英文去掉强度前缀，避免把搜索框挤没 */
+  function wxShortText(code,l){
+    var m=WMO[code];if(!m)return '';
+    if(l==='zh')return m[0];
+    var s=m[1].replace(/^(Light|Slight|Moderate|Mostly|Partly|Dense|Heavy|Violent|Freezing) /,'')
+      .replace(/rain showers/i,'Showers').replace(/snow showers/i,'Snow flurries')
+      .replace(/thunderstorm.*hail/i,'Storm hail');
+    return s.charAt(0).toUpperCase()+s.slice(1);
+  }
+
+  function renderPrompt(){
+    lastWx=null;busy=false;
+    var l=lang();
+    wxEl.dataset.state='prompt';
+    wxEl.textContent=l==='zh'?(tempOnly()?'天气':'显示天气'):(tempOnly()?'Weather':'Show weather');
+    wxEl.setAttribute('aria-label',l==='zh'?'显示本地天气（点击后请求 ipwho.is 与 Open-Meteo）':'Show local weather (requests ipwho.is and Open-Meteo after click)');
+    wxEl.title=wxEl.getAttribute('aria-label');
+    wxEl.hidden=false;
+  }
+  function renderLoading(){
+    wxEl.dataset.state='loading';
+    wxEl.textContent=lang()==='zh'?'加载中…':'Loading…';
+    wxEl.hidden=false;
+  }
+
+  function renderWx(w){
+    if(!w||typeof w.temp!=='number')return;
+    lastWx=w;
+    wxEl.dataset.state='weather';
+    var l=lang(),t=wxText(w.code,l);
+    if(tempOnly()){
+      wxEl.textContent=Math.round(w.temp)+'°';
+    }else if(narrow()){
+      var st=wxShortText(w.code,l);
+      wxEl.textContent=Math.round(w.temp)+'°'+(st?' '+st:'');
+    }else{
+      wxEl.textContent=(w.city?w.city+' ':'')+Math.round(w.temp)+'°C'+(t?' '+t:'');
+    }
+    wxEl.hidden=false;
+    wxEl.setAttribute('aria-label',l==='zh'?'打开火烧云 · 晚霞、朝霞、星空观测':'Open SkyNow · sunset, dawn and stargazing');
+    wxEl.title=wxEl.getAttribute('aria-label');
+  }
+
+  function geo(l,cb){
+    var k='nc_geo_'+l,c=load(k);
+    if(c&&typeof c.lat==='number'&&Date.now()-c.t<GEO_TTL){cb(c);return;}
+    function done(g){if(g)save(k,g);cb(g);}
+    fetchJSON('https://ipwho.is/'+(l==='zh'?'?lang=zh-CN':''),7000,function(d){
+      if(d&&d.success!==false&&typeof d.latitude==='number'){
+        done({t:Date.now(),lat:d.latitude,lon:d.longitude,city:d.city||d.region||''});return;
+      }
+      /* 备用定位：ipwho 被限流时走 ip.sb */
+      fetchJSON('https://api.ip.sb/geoip',7000,function(e){
+        if(!e||typeof e.latitude!=='number'){done(null);return;}
+        var city=e.city||e.region||'';
+        if(l==='zh')city=CN_CITY[city]||city;
+        done({t:Date.now(),lat:e.latitude,lon:e.longitude,city:city});
+      });
+    });
+  }
+
+  function initWx(){
+    if(busy)return;
+    var l=lang(),c=load('nc_wx_'+l);
+    if(c&&typeof c.temp==='number'&&Date.now()-c.t<WX_TTL){renderWx(c);return;}
+    busy=true;
+    renderLoading();
+    geo(l,function(g){
+      if(!g){renderPrompt();return;}
+      var u='https://api.open-meteo.com/v1/forecast?latitude='+g.lat+'&longitude='+g.lon+
+            '&current=temperature_2m,weather_code&timezone=auto';
+      fetchJSON(u,9000,function(d){
+        busy=false;
+        if(!d||!d.current||typeof d.current.temperature_2m!=='number'){renderPrompt();return;}
+        var w={t:Date.now(),city:g.city,temp:d.current.temperature_2m,code:d.current.weather_code};
+        save('nc_wx_'+l,w);
+        if(lang()===l)renderWx(w);
+      });
+    });
+  }
+
+  function refresh(){
+    renderDate();
+    var l=lang(),c=load('nc_wx_'+l);
+    if(c&&typeof c.temp==='number'&&Date.now()-c.t<WX_TTL){renderWx(c);}
+    else{renderPrompt();}
+  }
+
+  wxEl.addEventListener('click',function(e){
+    if(wxEl.dataset.state==='prompt'){e.preventDefault();initWx();}
+    else if(wxEl.dataset.state==='loading'){e.preventDefault();}
+  });
+
+  refresh();
+  setInterval(renderDate,60000);
+  var rz;
+  window.addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(function(){renderDate();if(lastWx)renderWx(lastWx);},120);});
+  document.addEventListener('ncn:lang',refresh);
+})();
+</script>
+</body>
+</html>
