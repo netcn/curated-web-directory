@@ -1,7 +1,7 @@
 /* netcn 简洁导航 service worker —— 导航请求网络优先，离线回退 /offline.html；
-   静态资源缓存优先（忽略版本查询串），同源 GET 运行时补缓存。
+   静态资源只读当前版本缓存（忽略版本查询串），旧版本缓存不参与匹配，避免新旧壳层混用。
    缓存版本由 sync-shell.mjs 按 core/sites.json version 自动注入。 */
-const SW_VERSION = '20261220a1';
+const SW_VERSION = '20261221a1';
 const CACHE = 'netcn-home-' + SW_VERSION;
 const CORE = [
   '/',
@@ -18,7 +18,11 @@ const CORE = [
 
 self.addEventListener('install', event => {
   event.waitUntil(
-    caches.open(CACHE).then(cache => cache.addAll(CORE).catch(() => {})).then(() => self.skipWaiting())
+    caches.open(CACHE).then(cache =>
+      Promise.allSettled(CORE.map(u => fetch(u, { cache: 'reload' }).then(res => {
+        if (res && res.ok) return cache.put(u, res);
+      }).catch(() => null)))
+    ).then(() => self.skipWaiting())
   );
 });
 
@@ -45,16 +49,22 @@ self.addEventListener('fetch', event => {
   if (req.mode === 'navigate') {
     event.respondWith(
       fetch(req).then(res => { put(req, res); return res; }).catch(() =>
-        caches.match(req, { ignoreSearch: true }).then(hit => hit || caches.match('/offline.html'))
+        caches.open(CACHE).then(cache =>
+          cache.match(req, { ignoreSearch: true }).then(hit =>
+            hit || cache.match('/offline.html').then(off => off || cache.match('/'))
+          )
+        )
       )
     );
     return;
   }
 
   event.respondWith(
-    caches.match(req, { ignoreSearch: true }).then(hit => hit || fetch(req).then(res => {
-      put(req, res);
-      return res;
-    }))
+    caches.open(CACHE).then(cache =>
+      cache.match(req, { ignoreSearch: true }).then(hit => hit || fetch(req).then(res => {
+        if (res && res.ok) cache.put(req, res.clone()).catch(() => {});
+        return res;
+      }).catch(() => new Response('', { status: 504, statusText: 'Gateway Timeout' })))
+    )
   );
 });
